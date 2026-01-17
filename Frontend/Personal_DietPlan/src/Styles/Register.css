@@ -1,0 +1,166 @@
+/* ---------- REGISTER – LARGE + ANIMATED ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-light: #162aaa;
+    --bg-card-light: #2886ca;
+    --bg-soft-light: #033d5c;
+    --sunflower: #fcca46;
+    --slate-green: #2dd4bf;
+    --text-main-light: #1a1622;
+    --text-soft-light: #5a4485;
+    --border-light: rgba(139, 95, 191, .15);
+    --shadow-register: 0 25px 50px rgba(139, 95, 191, .15);
+}
+
+.register-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(220, 20, 60, .15) 0, transparent 45%),
+        radial-gradient(circle at bottom right, rgba(244, 211, 94, .18) 0, transparent 50%),
+        linear-gradient(135deg, #111010 0%, #000 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.register-card {
+    background: linear-gradient(145deg, var(--bg-card), var(--bg-soft));
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 40px 32px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: var(--shadow-register);
+    text-align: center;
+    animation: fadeIn 1s ease-out both;
+}
+
+.register-header {
+    margin-bottom: 24px;
+    animation: slideDown .8s ease-out both;
+}
+
+.register-header h2 {
+    font-size: 28px;
+    letter-spacing: .08em;
+    color: var(--sunflower);
+    margin-bottom: 6px;
+}
+
+.register-header p {
+    font-size: 14px;
+    color: var(--text-soft);
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: fadeUp 1s ease-out both;
+}
+
+.register-form input {
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border-light);
+    background: #ffffff;
+    color: var(--text-main-light);
+    font-size: 16px;
+    transition: border .2s ease, transform .2s ease;
+}
+
+.register-form input:focus {
+    border-color: var(--slate-green);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+.register-btn {
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, rgba(28, 56, 104, 0.85));
+    color: white;
+    font-weight: 600;
+    letter-spacing: .06em;
+    cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.register-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(252, 202, 70, .6);
+}
+
+.register-footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--text-soft);
+    animation: fadeUp 1s ease-out both;
+}
+
+.register-link {
+    color: var(--lilac-light);
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.register-link:hover {
+    color: var(--slate-green);
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- MOBILE + TABLET ---------- */
+@media (max-width: 600px) {
+    .register-card {
+        padding: 24px 20px;
+        max-width: 320px;
+    }
+
+    .register-header h2 {
+        font-size: 24px;
+    }
+
+    .register-form input,
+    .register-btn {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,133 @@
+/* =========================
+   ADMIN PROFILE PAGE
+========================= */
+.admin-profile-page {
+    margin-left: 220px;
+    /* sidebar space */
+    padding: 30px;
+    background: #f4f6f8;
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, -apple-system;
+}
+
+/* PAGE TITLE */
+.admin-profile-page h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #263238;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    max-width: 800px;
+}
+
+/* AVATAR */
+.profile-avatar {
+    flex: 0 0 150px;
+    margin-right: 30px;
+}
+
+.profile-avatar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1976d2;
+}
+
+/* INFO SECTION */
+.profile-info {
+    flex: 1;
+}
+
+.info-item {
+    margin-bottom: 15px;
+}
+
+.info-item .label {
+    font-weight: 600;
+    color: #555;
+    margin-right: 10px;
+}
+
+.info-item .value {
+    font-weight: 500;
+    color: #263238;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+    margin-top: 15px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+    background: #0d47a1;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 992px) {
+    .admin-profile-page {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-avatar {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .edit-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-profile-page h2 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .profile-avatar img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .edit-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}

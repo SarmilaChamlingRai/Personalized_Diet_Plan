@@ -1,0 +1,177 @@
+:root {
+    --lilac: #5a4485;
+    --ice: #7dd3fc;
+    /* Accent color */
+    --text-main: #ffffff;
+    --text-soft: #c7c7d1;
+    --bg-card: #03354d;
+    /* Header background */
+    --border-subtle: rgba(90, 68, 133, 0.15);
+    --crimson: #1b6c8f;
+    /* Primary highlight color */
+    --shadow-header: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- MAIN HEADER ---------- */
+.main-header {
+    width: 100%;
+    background: var(--bg-card);
+    box-shadow: var(--shadow-header);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+/* ---------- INNER CONTAINER ---------- */
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ---------- LOGO ---------- */
+.name-logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-main);
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.3s ease;
+}
+
+.name-logo span {
+    color: var(--ice);
+}
+
+/* ---------- NAVIGATION ---------- */
+.header-nav {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-link {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-soft);
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--text-main);
+}
+
+.nav-link-active {
+    color: var(--ice);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--ice);
+    transition: 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link-active::after {
+    width: 100%;
+}
+
+/* ---------- HEADER ACTION BUTTONS ---------- */
+.header-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.header-btn {
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* PRIMARY BUTTON */
+.header-btn-primary {
+    border: 1px solid var(--ice);
+    color: var(--text-main);
+    background: var(--ice);
+}
+
+.header-btn-primary:hover {
+    background: var(--text-main);
+    color: var(--crimson);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* OUTLINE BUTTON */
+.header-btn-outline {
+    border: 1px solid var(--ice);
+    color: var(--ice);
+    background: transparent;
+}
+
+.header-btn-outline:hover {
+    background: var(--ice);
+    color: var(--bg-card);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(125, 211, 252, 0.3);
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-actions {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .header-btn {
+        padding: 6px 14px;
+        font-size: 12px;
+    }
+}
+
+/* ---------- LARGE DESKTOP ---------- */
+@media (min-width: 1200px) {
+    .header-inner {
+        max-width: 1400px;
+    }
+}

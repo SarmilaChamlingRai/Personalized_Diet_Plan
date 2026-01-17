@@ -1,0 +1,1001 @@
+age,height,weight,bmi,sex,blood_group,blood_pressure,sugar_level,allergies,meal_id,food_name,vegetarian,non_vegetarian,calories,protein_g,carbs_g,fat_g,keto,gluten_free,sugar_free,oil_free
+56,184,99,29.24149338374291,Male,AB+,High,High,peanuts,M0001,Dal Bhat,No,Yes,563,26,94,18,No,No,No,Yes
+69,164,73,27.141582391433676,Male,A-,High,High,none,M0002,Dal Bhat,No,Yes,311,19,91,8,No,No,No,Yes
+46,174,92,30.38710529792575,Female,A-,High,Normal,eggs,M0003,Momo,No,Yes,608,14,28,24,Yes,No,No,Yes
+32,186,83,23.991212856977683,Female,AB-,High,Low,none,M0004,Vegetable Soup,No,Yes,206,13,21,38,No,No,No,No
+60,177,74,23.620287912158062,Female,B+,High,High,seafood,M0005,Vegetable Soup,Yes,No,396,13,99,16,No,Yes,No,Yes
+25,159,99,39.15984336062655,Male,A-,Low,High,gluten,M0006,Vegetable Soup,No,Yes,566,24,89,37,Yes,No,Yes,Yes
+38,188,78,22.068809416025353,Female,A-,Low,Low,none,M0007,Chicken Curry,No,Yes,449,5,78,28,Yes,No,No,Yes
+56,166,88,31.934968790825955,Female,O+,Low,Normal,peanuts,M0008,Salad,No,Yes,794,21,38,24,Yes,Yes,Yes,No
+36,188,80,22.634676324128566,Female,O+,Low,Low,dairy,M0009,Vegetable Soup,Yes,No,439,16,47,9,Yes,Yes,No,No
+40,171,96,32.83061454806607,Female,B-,Normal,Low,eggs,M0010,Salad,No,Yes,579,14,91,34,Yes,Yes,Yes,No
+28,175,92,30.040816326530614,Female,AB-,Low,Low,none,M0011,Momo,No,Yes,670,9,33,28,Yes,Yes,Yes,No
+28,174,99,32.69916765755053,Male,B+,High,High,none,M0012,Vegetable Soup,No,Yes,654,22,43,11,Yes,No,Yes,No
+41,166,72,26.1286108288576,Male,AB-,Low,Normal,peanuts,M0013,Momo,Yes,No,565,19,63,20,No,Yes,Yes,No
+53,162,93,35.43667123914037,Male,A+,Normal,Normal,gluten,M0014,Vegetable Soup,No,Yes,489,10,75,19,No,Yes,Yes,No
+57,169,87,30.461118308182492,Female,O-,High,Low,none,M0015,Dal Bhat,No,Yes,602,11,70,27,No,No,Yes,Yes
+41,174,69,22.79032897344431,Female,B+,Low,High,none,M0016,Pizza,No,Yes,257,21,51,16,Yes,Yes,No,Yes
+20,153,72,30.757400999615534,Female,B+,Low,Low,gluten,M0017,Momo,Yes,No,720,10,69,33,No,Yes,Yes,Yes
+39,159,94,37.18207349392824,Male,AB+,Low,High,peanuts,M0018,Vegetable Soup,Yes,No,503,12,60,19,Yes,No,Yes,No
+19,152,65,28.133656509695292,Female,AB-,High,High,eggs,M0019,Pizza,Yes,No,314,16,85,33,No,No,No,No
+41,167,99,35.49786654236437,Female,B-,High,High,eggs,M0020,Momo,Yes,No,409,25,44,25,No,No,Yes,Yes
+61,185,91,26.588750913075234,Female,AB+,Normal,High,none,M0021,Chicken Curry,No,Yes,240,18,80,19,No,No,No,Yes
+47,171,57,19.493177387914233,Male,B+,High,Normal,gluten,M0022,Vegetable Soup,No,Yes,372,16,85,18,No,No,No,No
+55,183,99,29.56194571351787,Female,B+,High,High,none,M0023,Chicken Curry,Yes,No,433,27,61,20,Yes,No,Yes,No
+19,157,70,28.398718000730252,Male,B+,Low,High,dairy,M0024,Dal Bhat,Yes,No,789,14,84,19,Yes,No,Yes,No
+38,189,50,13.997368494722993,Female,A-,High,Low,eggs,M0025,Vegetable Soup,No,Yes,602,26,55,8,No,Yes,No,No
+50,168,57,20.19557823129252,Male,AB-,Low,Low,seafood,M0026,Dal Bhat,No,Yes,238,24,95,31,Yes,Yes,Yes,No
+29,186,78,22.54595907041276,Male,O-,Low,Normal,dairy,M0027,Pizza,Yes,No,318,19,28,27,Yes,No,No,No
+39,155,81,33.71488033298647,Male,O-,High,Low,none,M0028,Momo,Yes,No,534,11,55,33,No,Yes,Yes,No
+61,175,87,28.408163265306122,Female,AB+,Normal,High,peanuts,M0029,Salad,Yes,No,535,13,57,13,Yes,No,No,No
+42,183,54,16.124697661918837,Female,B+,Normal,Low,eggs,M0030,Dal Bhat,Yes,No,738,14,52,11,Yes,Yes,Yes,Yes
+66,155,96,39.95837669094693,Male,O-,High,Normal,seafood,M0031,Salad,No,Yes,273,14,61,8,Yes,No,Yes,No
+44,186,71,20.522603769221874,Male,O+,Normal,Low,dairy,M0032,Salad,Yes,No,390,20,80,9,Yes,Yes,No,No
+59,182,96,28.982007003985025,Female,AB-,Low,Low,eggs,M0033,Momo,Yes,No,523,11,65,9,No,No,No,No
+45,171,83,28.384802161348794,Female,O-,Low,Normal,gluten,M0034,Pizza,No,Yes,346,9,80,15,No,Yes,No,Yes
+33,170,50,17.301038062283737,Male,B-,High,Normal,peanuts,M0035,Momo,No,Yes,483,27,37,32,Yes,No,No,Yes
+32,155,75,31.217481789802285,Female,AB-,Normal,High,dairy,M0036,Vegetable Soup,No,Yes,412,7,89,20,No,Yes,Yes,No
+64,155,92,38.29344432882414,Female,B-,Normal,Low,gluten,M0037,Dal Bhat,No,Yes,593,22,99,34,No,Yes,No,Yes
+68,153,59,25.20398137468495,Female,O-,Low,High,none,M0038,Salad,No,Yes,538,15,34,8,No,No,No,Yes
+61,179,79,24.65590961580475,Female,O+,High,Low,gluten,M0039,Momo,Yes,No,221,19,67,6,Yes,Yes,Yes,Yes
+69,160,99,38.67187499999999,Male,B-,Normal,Low,dairy,M0040,Momo,Yes,No,304,25,91,7,Yes,Yes,Yes,No
+20,179,67,20.91070815517618,Female,A-,High,High,dairy,M0041,Momo,Yes,No,665,24,32,25,No,Yes,No,No
+54,180,66,20.37037037037037,Female,O-,Normal,Low,none,M0042,Dal Bhat,No,Yes,658,9,62,10,No,Yes,Yes,No
+68,173,75,25.05930702662969,Male,A-,Low,Low,gluten,M0043,Pizza,Yes,No,631,28,79,22,Yes,Yes,No,No
+24,158,57,22.832879346258608,Male,O-,Low,Low,gluten,M0044,Momo,No,Yes,420,16,76,9,No,No,Yes,No
+38,152,96,41.551246537396125,Female,A+,High,Normal,none,M0045,Dal Bhat,Yes,No,578,8,90,13,Yes,No,No,No
+26,180,89,27.469135802469133,Female,A+,Low,High,gluten,M0046,Salad,Yes,No,421,19,36,24,No,Yes,Yes,No
+56,189,98,27.434842249657066,Female,A+,Normal,Normal,eggs,M0047,Vegetable Soup,No,Yes,457,13,69,32,Yes,No,No,Yes
+35,186,61,17.632096196092032,Female,B-,Low,High,none,M0048,Chicken Curry,No,Yes,566,11,51,30,Yes,Yes,No,No
+21,185,76,22.205989773557338,Male,A-,High,High,peanuts,M0049,Dal Bhat,Yes,No,548,14,41,22,Yes,No,Yes,No
+42,173,57,19.045073340238563,Male,A-,High,Low,dairy,M0050,Chicken Curry,Yes,No,424,27,74,23,Yes,Yes,Yes,No
+31,180,74,22.839506172839506,Male,A-,High,High,peanuts,M0051,Momo,Yes,No,435,17,76,7,No,Yes,No,No
+67,155,95,39.54214360041623,Female,O+,Normal,Normal,eggs,M0052,Momo,Yes,No,382,12,32,13,Yes,Yes,No,No
+26,151,53,23.244594535327398,Female,A-,Normal,Normal,eggs,M0053,Dal Bhat,Yes,No,643,16,66,35,No,Yes,Yes,No
+43,169,82,28.71047932495361,Female,O+,Normal,Normal,seafood,M0054,Chicken Curry,No,Yes,205,26,81,21,Yes,No,Yes,No
+19,177,50,15.959653994701394,Female,A+,Normal,High,seafood,M0055,Momo,No,Yes,435,28,73,27,Yes,No,Yes,No
+37,160,68,26.562499999999996,Male,A+,Normal,Normal,seafood,M0056,Salad,No,Yes,326,23,48,38,No,No,Yes,Yes
+45,153,80,34.17488999957281,Male,B-,Low,High,none,M0057,Pizza,No,Yes,303,5,41,9,No,Yes,Yes,Yes
+64,164,65,24.167162403331353,Female,O-,Normal,Normal,gluten,M0058,Pizza,Yes,No,679,20,84,19,No,No,Yes,No
+24,155,63,26.22268470343392,Male,A+,Normal,Normal,eggs,M0059,Momo,Yes,No,354,26,48,7,Yes,No,Yes,No
+61,179,97,30.273711806747606,Female,O-,Low,High,peanuts,M0060,Chicken Curry,No,Yes,456,21,67,23,Yes,Yes,Yes,Yes
+25,187,54,15.442248848980523,Female,O-,Normal,Normal,peanuts,M0061,Vegetable Soup,Yes,No,434,29,24,32,No,Yes,Yes,No
+64,151,90,39.471952984518225,Male,AB-,High,Low,peanuts,M0062,Momo,No,Yes,699,22,54,7,Yes,Yes,No,No
+52,164,75,27.885187388459254,Female,B-,Normal,High,peanuts,M0063,Vegetable Soup,Yes,No,488,15,93,8,No,No,Yes,Yes
+31,160,77,30.078124999999993,Female,B+,Normal,High,seafood,M0064,Vegetable Soup,Yes,No,709,22,90,28,Yes,No,Yes,No
+34,157,51,20.690494543389182,Male,B+,High,High,peanuts,M0065,Chicken Curry,Yes,No,751,11,65,35,Yes,Yes,No,No
+53,175,99,32.326530612244895,Female,AB+,High,Low,gluten,M0066,Vegetable Soup,No,Yes,768,22,54,15,Yes,No,No,No
+67,154,55,23.19109461966605,Female,AB-,High,High,seafood,M0067,Salad,No,Yes,497,12,64,5,No,Yes,No,Yes
+57,155,58,24.141519250780433,Male,B-,High,Normal,peanuts,M0068,Chicken Curry,No,Yes,336,10,32,13,Yes,No,No,Yes
+21,175,82,26.775510204081634,Female,AB+,Normal,Normal,none,M0069,Momo,No,Yes,575,11,29,21,No,Yes,No,No
+19,153,90,38.446751249519416,Male,AB+,High,Normal,dairy,M0070,Salad,Yes,No,286,27,85,5,No,No,No,Yes
+23,168,74,26.218820861678008,Female,AB-,High,High,dairy,M0071,Dal Bhat,Yes,No,618,26,89,7,Yes,No,Yes,Yes
+59,169,97,33.96239627464025,Male,B+,Low,Normal,dairy,M0072,Pizza,Yes,No,398,14,91,30,No,No,No,Yes
+21,182,62,18.717546190073662,Male,B-,High,High,seafood,M0073,Momo,Yes,No,662,15,44,35,No,Yes,No,No
+46,169,58,20.307412205454995,Male,B+,High,Normal,peanuts,M0074,Momo,No,Yes,636,29,63,30,Yes,Yes,No,Yes
+35,161,62,23.9188302920412,Female,AB+,Low,Low,eggs,M0075,Momo,Yes,No,509,17,79,27,No,Yes,Yes,Yes
+43,150,80,35.55555555555556,Male,B-,Low,Low,eggs,M0076,Salad,Yes,No,795,13,66,34,No,No,No,Yes
+61,175,90,29.387755102040817,Male,AB+,Normal,Low,eggs,M0077,Dal Bhat,Yes,No,480,11,59,14,Yes,Yes,Yes,No
+51,163,60,22.582709172343712,Male,A-,Low,Low,seafood,M0078,Chicken Curry,No,Yes,522,13,26,12,Yes,No,No,Yes
+27,187,53,15.156281277703107,Male,AB-,Normal,High,gluten,M0079,Dal Bhat,No,Yes,351,17,65,29,Yes,Yes,No,Yes
+53,186,83,23.991212856977683,Male,O-,Low,Normal,none,M0080,Salad,No,Yes,501,7,42,26,No,Yes,Yes,No
+31,160,87,33.98437499999999,Female,B-,Low,Low,none,M0081,Momo,Yes,No,477,7,65,19,No,No,Yes,Yes
+48,185,95,27.757487216946675,Female,B-,Normal,High,dairy,M0082,Pizza,No,Yes,207,5,32,14,Yes,No,No,Yes
+65,162,53,20.195092211553114,Female,O-,Low,Low,dairy,M0083,Momo,Yes,No,434,25,40,24,No,Yes,Yes,Yes
+32,152,87,37.655817174515235,Female,AB+,Normal,Low,eggs,M0084,Chicken Curry,Yes,No,760,24,20,27,Yes,Yes,Yes,No
+25,182,68,20.528921627822726,Female,A-,Low,High,eggs,M0085,Vegetable Soup,Yes,No,501,6,38,5,Yes,No,No,No
+31,155,55,22.892819979188342,Female,O+,High,High,dairy,M0086,Pizza,No,Yes,237,29,79,6,Yes,No,No,Yes
+40,159,83,32.83097978719196,Female,O-,Low,Normal,peanuts,M0087,Momo,No,Yes,335,7,52,23,No,Yes,No,Yes
+57,154,67,28.25096980941137,Male,AB-,Normal,Normal,gluten,M0088,Pizza,Yes,No,620,19,23,18,No,No,Yes,Yes
+38,172,62,20.9572742022715,Female,B+,Low,Low,gluten,M0089,Vegetable Soup,Yes,No,418,28,22,12,Yes,Yes,No,Yes
+33,159,90,35.59985760056959,Male,AB+,Normal,Low,gluten,M0090,Dal Bhat,No,Yes,547,10,71,16,Yes,Yes,No,Yes
+62,151,72,31.577562387614577,Male,O-,Normal,Normal,gluten,M0091,Salad,No,Yes,745,17,47,30,No,Yes,Yes,Yes
+35,162,68,25.910684346898332,Female,O-,High,Normal,dairy,M0092,Momo,No,Yes,278,25,89,31,Yes,No,Yes,No
+64,189,94,26.315052770079227,Male,B-,High,High,none,M0093,Chicken Curry,Yes,No,472,5,89,33,No,Yes,No,Yes
+41,151,60,26.314635323012148,Male,B+,Normal,Normal,dairy,M0094,Dal Bhat,Yes,No,360,24,74,19,Yes,Yes,Yes,Yes
+43,169,50,17.506389832288786,Male,B+,Low,Normal,gluten,M0095,Momo,Yes,No,507,23,76,5,Yes,No,No,Yes
+42,150,73,32.44444444444444,Male,AB-,Normal,Low,dairy,M0096,Dal Bhat,No,Yes,573,5,35,32,No,No,Yes,No
+62,186,56,16.18684240952711,Female,B+,Normal,Normal,gluten,M0097,Chicken Curry,No,Yes,208,25,43,7,No,No,No,Yes
+58,158,74,29.642685467072578,Female,O-,Low,Low,seafood,M0098,Momo,No,Yes,643,26,88,22,No,Yes,Yes,No
+46,166,70,25.402816083611555,Female,O+,Low,Normal,eggs,M0099,Vegetable Soup,Yes,No,312,6,60,38,No,No,Yes,Yes
+32,158,64,25.63691716071142,Female,A+,Low,High,none,M0100,Vegetable Soup,Yes,No,404,19,96,36,No,No,Yes,Yes
+62,160,50,19.531249999999996,Female,AB+,Low,Normal,seafood,M0101,Chicken Curry,No,Yes,604,18,66,33,Yes,Yes,Yes,Yes
+18,164,61,22.679952409280194,Female,A+,Normal,Normal,peanuts,M0102,Pizza,Yes,No,396,23,95,29,Yes,Yes,No,Yes
+42,173,56,18.710949246550168,Female,O-,Normal,Normal,dairy,M0103,Chicken Curry,No,Yes,314,15,88,30,No,Yes,Yes,Yes
+24,187,64,18.301924561754696,Female,A+,High,Low,peanuts,M0104,Pizza,Yes,No,320,19,50,12,No,Yes,No,Yes
+26,184,70,20.6758034026465,Female,O-,Normal,High,dairy,M0105,Momo,No,Yes,264,10,49,23,Yes,No,Yes,No
+41,179,68,21.22280827689523,Female,A+,Low,Normal,eggs,M0106,Pizza,Yes,No,475,24,37,26,Yes,Yes,Yes,Yes
+18,180,78,24.074074074074073,Male,B+,High,Low,seafood,M0107,Momo,Yes,No,438,13,63,33,No,No,No,Yes
+61,154,74,31.20256367009614,Female,A-,Low,High,eggs,M0108,Momo,No,Yes,501,9,46,37,No,Yes,Yes,Yes
+25,163,82,30.863035868869737,Male,B+,Normal,Low,gluten,M0109,Salad,No,Yes,591,24,45,39,Yes,Yes,Yes,No
+41,160,98,38.28124999999999,Male,B+,High,Low,eggs,M0110,Momo,No,Yes,721,6,79,7,No,No,No,Yes
+28,158,81,32.446723281525394,Male,AB-,Low,High,eggs,M0111,Pizza,No,Yes,568,10,37,23,Yes,No,Yes,No
+68,183,98,29.26334020126011,Male,B-,High,Normal,gluten,M0112,Salad,No,Yes,432,22,75,14,Yes,No,No,Yes
+34,161,84,32.40615716986227,Female,B-,High,Low,dairy,M0113,Salad,Yes,No,394,27,50,31,No,Yes,Yes,Yes
+25,184,93,27.469281663516067,Male,A+,Normal,Low,gluten,M0114,Momo,No,Yes,211,23,78,19,Yes,Yes,Yes,No
+52,184,87,25.697069943289225,Female,O-,Low,Normal,seafood,M0115,Chicken Curry,No,Yes,376,13,21,15,Yes,No,Yes,No
+52,150,75,33.333333333333336,Female,AB-,High,Normal,eggs,M0116,Chicken Curry,No,Yes,416,25,58,30,Yes,No,No,Yes
+50,189,60,16.79684219366759,Male,B+,High,High,gluten,M0117,Vegetable Soup,Yes,No,210,28,80,28,No,Yes,Yes,No
+22,171,84,28.726787729557817,Female,AB-,Low,High,eggs,M0118,Salad,No,Yes,645,10,82,17,Yes,No,Yes,No
+59,178,57,17.99015275849009,Male,A+,High,High,seafood,M0119,Momo,No,Yes,363,18,37,36,No,No,Yes,Yes
+56,157,95,38.541117286705344,Male,B-,High,Normal,peanuts,M0120,Chicken Curry,No,Yes,750,28,36,8,Yes,Yes,Yes,Yes
+58,160,63,24.609374999999996,Female,A-,High,Low,seafood,M0121,Momo,Yes,No,252,17,58,17,Yes,No,Yes,Yes
+45,186,59,17.05399468146606,Female,AB+,Low,Low,none,M0122,Momo,Yes,No,417,15,90,13,Yes,Yes,Yes,No
+24,163,51,19.195302796492154,Male,A+,Low,High,none,M0123,Salad,No,Yes,559,16,73,38,Yes,Yes,Yes,Yes
+26,179,95,29.64951156330951,Female,AB-,Low,Normal,none,M0124,Vegetable Soup,Yes,No,584,23,95,11,Yes,Yes,Yes,Yes
+25,184,58,17.131379962192817,Female,A-,Low,Low,eggs,M0125,Salad,No,Yes,255,23,54,5,No,No,Yes,No
+29,170,52,17.99307958477509,Female,AB+,Normal,High,dairy,M0126,Dal Bhat,Yes,No,317,25,30,16,No,No,No,No
+51,186,70,20.23355301190889,Male,O+,High,Low,dairy,M0127,Chicken Curry,No,Yes,452,23,80,25,Yes,No,Yes,Yes
+50,154,75,31.624219935908247,Male,A+,Low,Low,dairy,M0128,Chicken Curry,Yes,No,379,28,63,15,No,No,No,No
+65,168,57,20.19557823129252,Female,A+,High,Normal,eggs,M0129,Chicken Curry,No,Yes,614,17,87,18,No,Yes,No,No
+40,163,97,36.50871316195567,Female,O+,High,Normal,seafood,M0130,Pizza,No,Yes,434,18,44,38,Yes,Yes,No,No
+41,175,51,16.653061224489797,Female,O+,Normal,Low,dairy,M0131,Momo,Yes,No,279,28,67,38,No,No,Yes,Yes
+54,153,55,23.49523687470631,Female,A+,Low,High,peanuts,M0132,Salad,No,Yes,221,22,51,29,No,No,No,Yes
+52,174,77,25.43268595587264,Female,O+,Low,Normal,none,M0133,Chicken Curry,No,Yes,676,16,23,8,No,No,No,Yes
+61,174,78,25.762980578676178,Male,B+,High,Low,seafood,M0134,Dal Bhat,No,Yes,639,8,57,30,No,No,No,No
+57,167,75,26.89232313815483,Female,AB+,Low,Normal,none,M0135,Chicken Curry,No,Yes,769,14,82,20,Yes,Yes,Yes,Yes
+39,189,74,20.71610537219003,Male,AB+,High,Normal,dairy,M0136,Vegetable Soup,Yes,No,292,21,66,14,No,No,No,Yes
+44,157,61,24.747454257779218,Female,AB+,High,Normal,seafood,M0137,Momo,No,Yes,391,8,20,6,Yes,Yes,Yes,No
+52,188,54,15.278406518786783,Male,B+,Normal,Low,gluten,M0138,Momo,Yes,No,302,16,22,39,Yes,No,No,No
+18,189,83,23.23563170124017,Female,O-,Normal,High,peanuts,M0139,Salad,Yes,No,595,17,81,23,No,No,No,Yes
+52,163,97,36.50871316195567,Male,O+,Normal,High,dairy,M0140,Pizza,Yes,No,206,8,83,10,Yes,No,Yes,No
+54,181,86,26.25072494734593,Female,A-,High,High,dairy,M0141,Salad,Yes,No,766,14,36,23,No,Yes,Yes,Yes
+64,187,64,18.301924561754696,Male,O+,Low,Normal,peanuts,M0142,Chicken Curry,No,Yes,430,29,97,12,Yes,No,No,Yes
+31,182,93,28.076319285110493,Male,A+,Normal,Low,peanuts,M0143,Vegetable Soup,No,Yes,773,7,81,18,No,Yes,No,Yes
+20,172,85,28.73174689021093,Male,B-,Low,Normal,gluten,M0144,Dal Bhat,Yes,No,439,19,54,14,No,Yes,No,No
+18,164,64,23.795359904818564,Male,AB-,Normal,High,dairy,M0145,Salad,No,Yes,289,6,32,7,Yes,No,Yes,No
+22,182,92,27.77442337881898,Male,AB-,Normal,High,eggs,M0146,Pizza,Yes,No,431,29,54,33,No,Yes,Yes,Yes
+43,174,97,32.038578411943455,Male,AB+,High,Low,dairy,M0147,Salad,No,Yes,656,29,62,19,No,Yes,No,Yes
+31,166,72,26.1286108288576,Female,O+,Normal,Normal,none,M0148,Momo,No,Yes,432,21,21,27,No,Yes,No,Yes
+56,182,55,16.604274846033086,Male,A-,Normal,High,seafood,M0149,Chicken Curry,No,Yes,553,10,75,27,No,No,Yes,Yes
+44,151,95,41.6648392614359,Female,A+,High,Low,seafood,M0150,Chicken Curry,Yes,No,532,12,96,22,Yes,Yes,Yes,No
+26,163,99,37.26147013436712,Female,B+,Low,Normal,none,M0151,Chicken Curry,Yes,No,638,7,70,23,Yes,Yes,No,Yes
+32,189,93,26.035105400184765,Female,O-,Normal,Normal,seafood,M0152,Chicken Curry,No,Yes,574,29,73,32,Yes,No,Yes,Yes
+32,189,92,25.755158030290307,Female,B+,High,High,peanuts,M0153,Chicken Curry,Yes,No,491,22,35,30,No,No,No,No
+43,188,94,26.595744680851066,Female,A-,Normal,High,seafood,M0154,Chicken Curry,Yes,No,544,26,37,14,Yes,Yes,Yes,Yes
+59,155,70,29.1363163371488,Male,A+,High,Normal,seafood,M0155,Dal Bhat,No,Yes,627,5,26,8,No,Yes,No,Yes
+30,155,72,29.968782518210194,Male,AB+,Low,Normal,none,M0156,Pizza,Yes,No,329,20,64,6,No,Yes,No,Yes
+68,152,92,39.81994459833795,Male,O+,Low,High,gluten,M0157,Chicken Curry,No,Yes,340,11,55,7,No,Yes,No,Yes
+49,156,65,26.709401709401707,Female,A+,High,Normal,seafood,M0158,Pizza,No,Yes,614,7,60,11,Yes,No,Yes,Yes
+56,157,96,38.946813258144346,Male,AB-,High,High,eggs,M0159,Vegetable Soup,No,Yes,292,27,61,20,Yes,No,No,No
+66,164,64,23.795359904818564,Male,O-,High,Normal,seafood,M0160,Chicken Curry,Yes,No,483,8,26,35,Yes,Yes,No,No
+69,178,74,23.355636914530994,Male,B+,Low,High,gluten,M0161,Salad,No,Yes,422,13,34,14,Yes,No,Yes,No
+49,182,85,25.661152034778407,Male,O-,Normal,Low,none,M0162,Chicken Curry,No,Yes,662,9,79,23,No,Yes,No,No
+21,179,60,18.726007303142847,Male,O-,Low,High,gluten,M0163,Momo,Yes,No,744,23,59,32,Yes,No,No,Yes
+47,188,64,18.107741059302853,Female,A-,High,High,none,M0164,Dal Bhat,Yes,No,475,19,56,21,Yes,No,No,No
+54,176,53,17.110020661157026,Male,A-,High,Low,peanuts,M0165,Salad,Yes,No,339,12,85,32,Yes,Yes,Yes,No
+40,185,70,20.45288531775018,Female,O+,Low,Normal,none,M0166,Salad,Yes,No,556,10,74,23,Yes,Yes,Yes,No
+56,178,62,19.568236333796236,Female,A-,High,Low,peanuts,M0167,Momo,No,Yes,222,22,96,27,No,Yes,Yes,No
+62,187,71,20.303697560696612,Female,A-,Low,High,peanuts,M0168,Chicken Curry,Yes,No,469,23,99,24,Yes,Yes,Yes,No
+32,182,68,20.528921627822726,Female,A+,High,Normal,none,M0169,Dal Bhat,Yes,No,532,28,75,17,Yes,No,No,No
+60,186,83,23.991212856977683,Female,AB-,Normal,Low,eggs,M0170,Salad,Yes,No,284,19,63,17,Yes,No,Yes,No
+46,176,63,20.33832644628099,Male,AB+,Normal,Normal,dairy,M0171,Dal Bhat,Yes,No,230,11,76,15,No,Yes,Yes,No
+53,182,53,16.000483033450067,Male,O+,High,Normal,none,M0172,Salad,No,Yes,439,14,25,19,Yes,No,Yes,Yes
+30,153,97,41.43705412448204,Male,A+,Low,Low,seafood,M0173,Chicken Curry,Yes,No,562,10,51,21,Yes,No,No,No
+49,171,95,32.488628979857054,Female,AB+,Normal,Normal,eggs,M0174,Vegetable Soup,No,Yes,588,18,93,32,Yes,Yes,No,Yes
+24,151,76,33.33187140914872,Male,O-,Low,Low,eggs,M0175,Salad,Yes,No,498,21,37,23,No,Yes,No,No
+68,159,78,30.853209920493647,Male,A+,High,High,seafood,M0176,Vegetable Soup,No,Yes,570,13,87,8,No,No,Yes,No
+39,154,96,40.47900151796256,Female,B-,Low,Normal,dairy,M0177,Salad,No,Yes,298,23,92,26,Yes,Yes,No,No
+45,159,77,30.457655947153988,Female,A+,Normal,High,eggs,M0178,Pizza,Yes,No,246,9,26,26,Yes,Yes,No,Yes
+19,182,84,25.359256128486894,Female,A-,Low,High,peanuts,M0179,Chicken Curry,No,Yes,621,27,27,38,No,No,Yes,Yes
+59,187,57,16.300151562812776,Female,AB+,Low,Normal,dairy,M0180,Momo,Yes,No,679,11,83,37,No,No,No,No
+62,162,65,24.76756591982929,Male,O+,High,Low,seafood,M0181,Vegetable Soup,No,Yes,778,23,26,37,No,Yes,Yes,Yes
+23,180,91,28.086419753086417,Female,O+,High,Normal,dairy,M0182,Momo,No,Yes,261,24,60,16,No,No,Yes,No
+45,185,85,24.835646457268076,Female,AB+,High,High,none,M0183,Chicken Curry,No,Yes,308,11,59,6,No,Yes,No,Yes
+45,173,79,26.395803401383272,Male,A-,Normal,High,dairy,M0184,Momo,Yes,No,748,28,22,32,Yes,Yes,Yes,Yes
+61,164,67,24.910767400356935,Male,B+,Normal,Low,peanuts,M0185,Chicken Curry,No,Yes,318,6,36,14,Yes,No,Yes,Yes
+61,178,51,16.09645246812271,Female,A+,High,Normal,none,M0186,Momo,Yes,No,797,29,85,26,Yes,No,Yes,No
+37,157,98,39.75820520102235,Male,A-,High,High,gluten,M0187,Vegetable Soup,No,Yes,581,27,98,21,Yes,Yes,Yes,Yes
+47,154,62,26.14268848035082,Female,B-,Normal,High,seafood,M0188,Pizza,No,Yes,591,20,71,30,No,Yes,Yes,Yes
+28,178,53,16.72768589824517,Female,AB-,Normal,High,seafood,M0189,Momo,No,Yes,251,17,41,7,No,Yes,Yes,No
+45,153,75,32.038959374599514,Male,O-,Normal,Low,dairy,M0190,Vegetable Soup,No,Yes,488,12,23,11,No,No,No,Yes
+42,161,74,28.54828131630724,Male,AB+,Normal,High,eggs,M0191,Salad,No,Yes,536,10,25,12,No,Yes,Yes,No
+56,151,79,34.64760317529933,Female,AB-,High,High,none,M0192,Chicken Curry,No,Yes,403,10,57,24,No,No,Yes,No
+50,176,60,19.369834710743802,Female,A+,Normal,Normal,gluten,M0193,Dal Bhat,Yes,No,437,13,45,16,Yes,Yes,Yes,Yes
+18,180,56,17.28395061728395,Female,O+,High,Normal,none,M0194,Dal Bhat,Yes,No,581,8,30,39,Yes,No,Yes,No
+44,185,80,23.37472607742878,Male,O-,Low,High,seafood,M0195,Chicken Curry,Yes,No,335,15,36,21,Yes,Yes,No,Yes
+69,185,93,27.173119065010955,Female,AB-,Low,High,none,M0196,Pizza,No,Yes,606,9,50,32,Yes,No,No,Yes
+30,175,59,19.26530612244898,Female,B+,Normal,Normal,gluten,M0197,Momo,Yes,No,707,29,96,14,Yes,Yes,Yes,No
+58,176,88,28.40909090909091,Female,AB-,Low,Low,eggs,M0198,Pizza,No,Yes,561,21,54,26,No,Yes,No,Yes
+20,154,62,26.14268848035082,Female,B-,Low,Low,dairy,M0199,Dal Bhat,Yes,No,580,24,35,37,No,Yes,Yes,Yes
+56,169,80,28.01022373166206,Female,O+,Low,Low,peanuts,M0200,Vegetable Soup,Yes,No,775,11,98,26,No,Yes,Yes,No
+23,160,56,21.874999999999996,Male,AB+,Normal,Low,none,M0201,Chicken Curry,No,Yes,453,19,37,17,No,No,Yes,No
+25,159,98,38.764289387286894,Female,A+,Normal,Low,peanuts,M0202,Chicken Curry,No,Yes,676,29,81,31,No,No,Yes,Yes
+44,189,91,25.475210660395845,Female,AB+,Low,Low,seafood,M0203,Pizza,Yes,No,313,19,46,19,Yes,No,No,No
+26,187,91,26.023048986244955,Female,O-,High,Low,dairy,M0204,Vegetable Soup,Yes,No,219,18,54,26,Yes,No,No,No
+54,155,85,35.37981269510926,Female,A+,Low,Low,dairy,M0205,Pizza,Yes,No,727,17,64,34,Yes,No,Yes,No
+50,157,69,27.993022029291247,Male,A-,Normal,Normal,none,M0206,Momo,Yes,No,344,15,54,38,No,Yes,Yes,No
+68,172,53,17.915089237425637,Male,B+,Normal,Low,eggs,M0207,Salad,No,Yes,407,17,47,38,No,No,No,Yes
+59,175,56,18.285714285714285,Male,A-,Normal,Low,dairy,M0208,Vegetable Soup,Yes,No,730,26,28,39,No,No,No,Yes
+61,161,50,19.28937926777516,Female,A-,Low,Low,none,M0209,Salad,No,Yes,575,28,95,23,No,No,Yes,No
+41,175,93,30.367346938775512,Female,AB+,High,High,none,M0210,Momo,No,Yes,703,13,34,12,Yes,No,No,Yes
+32,162,94,35.81771071483005,Male,O-,Normal,Normal,peanuts,M0211,Salad,Yes,No,365,14,40,37,No,Yes,Yes,No
+49,189,91,25.475210660395845,Male,B+,Normal,Normal,dairy,M0212,Dal Bhat,No,Yes,749,8,71,32,Yes,Yes,No,No
+49,167,96,34.42217361683818,Male,AB-,Low,Normal,none,M0213,Salad,Yes,No,380,21,54,29,No,Yes,No,Yes
+41,174,62,20.478266613819528,Female,A+,High,Low,peanuts,M0214,Momo,No,Yes,643,18,70,21,Yes,Yes,No,Yes
+58,182,71,21.434609346697258,Female,A+,Low,Low,gluten,M0215,Salad,No,Yes,531,28,74,28,No,No,No,Yes
+69,189,70,19.59631589261219,Male,B-,Normal,High,peanuts,M0216,Chicken Curry,Yes,No,702,22,96,25,No,No,Yes,Yes
+66,161,71,27.390918560240728,Male,O+,High,Normal,peanuts,M0217,Pizza,No,Yes,278,15,63,6,Yes,Yes,Yes,No
+66,185,77,22.498173849525198,Male,B-,High,Low,none,M0218,Dal Bhat,No,Yes,784,20,84,35,Yes,Yes,No,No
+69,153,58,24.77679524969029,Female,AB-,Normal,Normal,seafood,M0219,Chicken Curry,Yes,No,595,5,99,37,No,No,Yes,Yes
+29,154,75,31.624219935908247,Female,B-,High,High,seafood,M0220,Chicken Curry,No,Yes,302,11,44,34,Yes,No,No,No
+56,186,58,16.76494392415308,Female,A+,High,High,eggs,M0221,Momo,No,Yes,601,14,66,16,No,Yes,No,Yes
+19,157,64,25.96454217209623,Male,AB+,Low,High,seafood,M0222,Pizza,Yes,No,423,13,99,16,No,Yes,Yes,Yes
+20,177,59,18.832391713747644,Male,A-,Normal,Normal,peanuts,M0223,Pizza,Yes,No,717,29,75,28,Yes,Yes,Yes,Yes
+66,180,73,22.530864197530864,Female,O-,Normal,Low,eggs,M0224,Vegetable Soup,No,Yes,435,7,57,28,No,Yes,Yes,No
+54,158,91,36.45249158788655,Male,A-,Normal,Low,none,M0225,Dal Bhat,No,Yes,626,26,30,15,No,No,No,No
+66,178,57,17.99015275849009,Female,A-,Normal,High,dairy,M0226,Momo,No,Yes,315,27,86,17,Yes,No,Yes,Yes
+34,163,73,27.475629493018182,Male,B+,Normal,Low,peanuts,M0227,Dal Bhat,Yes,No,362,18,34,31,No,No,Yes,Yes
+66,189,65,18.19657904313989,Male,A+,High,High,peanuts,M0228,Vegetable Soup,No,Yes,425,29,20,12,No,Yes,Yes,Yes
+19,171,98,33.51458568448412,Male,AB-,Low,Normal,eggs,M0229,Salad,No,Yes,429,19,26,14,No,No,Yes,Yes
+19,160,75,29.296874999999993,Male,AB-,Normal,High,none,M0230,Chicken Curry,No,Yes,381,6,20,12,No,No,No,No
+45,172,76,25.689561925365066,Female,O-,Low,Normal,gluten,M0231,Dal Bhat,No,Yes,448,28,68,24,Yes,Yes,No,No
+40,150,86,38.22222222222222,Male,AB+,Low,High,peanuts,M0232,Chicken Curry,No,Yes,517,18,92,12,Yes,Yes,No,Yes
+54,186,53,15.31969013758816,Female,B+,High,Low,gluten,M0233,Momo,No,Yes,409,20,48,13,Yes,Yes,No,Yes
+49,170,99,34.256055363321806,Female,O+,Normal,Low,gluten,M0234,Salad,Yes,No,591,11,45,11,No,Yes,No,No
+50,175,73,23.836734693877553,Female,AB+,High,High,seafood,M0235,Momo,Yes,No,295,8,64,18,Yes,Yes,No,Yes
+18,185,68,19.86851716581446,Male,B-,Normal,Low,none,M0236,Salad,No,Yes,285,22,90,32,Yes,Yes,No,No
+36,172,85,28.73174689021093,Female,AB+,High,Low,gluten,M0237,Salad,No,Yes,614,28,31,6,Yes,No,Yes,No
+19,150,88,39.111111111111114,Female,AB+,Low,Low,none,M0238,Chicken Curry,Yes,No,593,9,51,12,No,No,No,Yes
+61,189,59,16.516894823773132,Female,A-,Normal,Normal,seafood,M0239,Momo,Yes,No,700,10,39,17,Yes,No,No,No
+43,164,74,27.513384889946465,Male,AB+,Low,Low,none,M0240,Momo,Yes,No,781,11,70,25,Yes,No,No,No
+49,170,67,23.18339100346021,Male,AB-,Low,Normal,peanuts,M0241,Dal Bhat,No,Yes,332,19,55,32,No,No,No,No
+23,158,68,27.239224483255885,Female,B-,High,High,gluten,M0242,Momo,No,Yes,513,5,86,39,No,No,Yes,No
+49,158,85,34.049030604069856,Male,B-,Normal,Low,none,M0243,Dal Bhat,No,Yes,420,28,20,27,No,Yes,No,Yes
+21,159,59,23.337684427040067,Female,A+,Low,Low,dairy,M0244,Pizza,No,Yes,637,8,46,19,No,Yes,No,No
+28,175,82,26.775510204081634,Female,AB+,High,Low,none,M0245,Pizza,Yes,No,245,29,59,6,No,Yes,Yes,No
+34,184,99,29.24149338374291,Male,A-,Normal,High,gluten,M0246,Pizza,Yes,No,391,5,33,16,No,No,No,No
+55,174,54,17.8359096313912,Female,AB+,Normal,Normal,seafood,M0247,Vegetable Soup,Yes,No,719,15,88,7,Yes,No,No,Yes
+41,175,96,31.346938775510203,Male,O+,Low,Normal,seafood,M0248,Momo,Yes,No,578,22,98,9,Yes,Yes,No,Yes
+22,160,98,38.28124999999999,Male,O+,Normal,Low,gluten,M0249,Vegetable Soup,No,Yes,533,18,25,7,No,Yes,No,Yes
+69,187,84,24.021275987303035,Female,A-,Low,High,peanuts,M0250,Momo,No,Yes,238,26,52,23,No,Yes,No,No
+51,151,93,40.78768475066883,Male,A+,Normal,High,peanuts,M0251,Dal Bhat,Yes,No,492,15,74,6,Yes,Yes,No,Yes
+23,156,83,34.10585141354372,Male,A+,High,High,seafood,M0252,Vegetable Soup,Yes,No,361,14,38,21,No,Yes,No,Yes
+39,167,82,29.402273297715947,Female,B-,Low,High,seafood,M0253,Vegetable Soup,Yes,No,530,21,96,18,No,No,Yes,Yes
+28,176,70,22.59814049586777,Female,B-,Low,High,gluten,M0254,Vegetable Soup,Yes,No,303,8,48,32,Yes,No,Yes,No
+65,183,66,19.70796380901191,Male,B+,Normal,Normal,peanuts,M0255,Salad,Yes,No,360,28,80,31,No,No,No,Yes
+33,176,71,22.920971074380166,Male,A-,Normal,Normal,seafood,M0256,Dal Bhat,No,Yes,253,19,89,14,No,Yes,Yes,Yes
+50,166,97,35.20104514443316,Female,AB+,Low,Normal,peanuts,M0257,Pizza,No,Yes,233,20,98,7,Yes,No,No,Yes
+26,173,86,28.734672057202044,Male,O-,Normal,Low,seafood,M0258,Dal Bhat,Yes,No,441,25,99,29,Yes,Yes,Yes,No
+23,174,64,21.13885585942661,Male,A-,High,High,none,M0259,Salad,Yes,No,312,17,43,26,Yes,No,No,No
+33,156,84,34.51676528599605,Male,B+,Normal,Low,dairy,M0260,Momo,Yes,No,517,13,42,34,Yes,Yes,Yes,Yes
+46,155,77,32.04994797086368,Male,B-,High,High,eggs,M0261,Dal Bhat,No,Yes,222,15,29,25,Yes,Yes,No,Yes
+20,173,56,18.710949246550168,Male,A-,High,Normal,none,M0262,Vegetable Soup,No,Yes,757,15,73,34,No,No,Yes,Yes
+37,182,81,24.453568409612362,Male,A-,High,Low,eggs,M0263,Pizza,No,Yes,317,10,60,32,No,No,Yes,No
+53,178,60,18.93700290367378,Male,B-,High,Normal,seafood,M0264,Pizza,Yes,No,411,5,68,35,No,No,No,No
+36,171,59,20.177148524332274,Female,AB-,High,High,dairy,M0265,Momo,No,Yes,617,26,36,30,No,No,No,Yes
+43,175,58,18.93877551020408,Female,B+,Normal,High,dairy,M0266,Dal Bhat,Yes,No,312,10,75,26,No,No,Yes,No
+20,177,63,20.109164033323754,Female,B-,High,High,seafood,M0267,Salad,No,Yes,243,17,64,25,Yes,Yes,Yes,Yes
+36,170,62,21.453287197231838,Female,A+,Normal,Normal,seafood,M0268,Momo,No,Yes,327,26,49,5,No,No,No,No
+37,156,74,30.407626561472714,Female,AB+,High,High,peanuts,M0269,Dal Bhat,No,Yes,357,28,63,17,No,No,Yes,Yes
+49,166,51,18.507766003774133,Male,B-,Low,Normal,seafood,M0270,Chicken Curry,Yes,No,593,26,93,25,No,Yes,No,No
+24,169,84,29.410734918245165,Male,B+,High,Low,gluten,M0271,Pizza,Yes,No,711,9,74,13,No,No,Yes,Yes
+69,169,56,19.607156612163443,Male,O+,Low,High,seafood,M0272,Salad,No,Yes,244,19,38,21,No,Yes,Yes,No
+58,171,70,23.938989774631512,Male,A+,High,High,gluten,M0273,Vegetable Soup,Yes,No,307,22,48,25,Yes,No,No,Yes
+50,177,67,21.38593635289987,Female,O+,High,High,seafood,M0274,Salad,Yes,No,418,24,21,35,No,No,No,Yes
+57,189,52,14.557263234511913,Male,O-,High,Low,peanuts,M0275,Vegetable Soup,Yes,No,642,18,55,26,No,Yes,No,Yes
+56,156,91,37.39316239316239,Male,B-,Low,High,gluten,M0276,Salad,Yes,No,514,19,38,16,No,No,Yes,Yes
+35,150,88,39.111111111111114,Female,A+,Low,Normal,none,M0277,Pizza,Yes,No,376,9,26,10,No,No,Yes,No
+57,181,90,27.471688898385274,Male,AB+,High,Normal,gluten,M0278,Vegetable Soup,Yes,No,427,8,45,20,No,No,Yes,Yes
+18,162,98,37.34186861758877,Male,B-,Normal,High,peanuts,M0279,Dal Bhat,Yes,No,466,6,98,30,No,No,No,No
+28,179,60,18.726007303142847,Female,AB+,High,High,eggs,M0280,Vegetable Soup,No,Yes,578,11,57,9,Yes,Yes,Yes,No
+45,172,88,29.745808545159548,Male,AB-,Low,Low,gluten,M0281,Momo,Yes,No,688,14,22,13,No,Yes,Yes,Yes
+42,168,73,25.86451247165533,Male,A-,High,Low,seafood,M0282,Dal Bhat,Yes,No,489,20,99,18,Yes,No,No,Yes
+67,181,95,28.997893837184456,Male,O+,Low,Low,seafood,M0283,Momo,No,Yes,556,14,85,34,Yes,No,Yes,Yes
+40,179,68,21.22280827689523,Male,A+,Low,High,eggs,M0284,Salad,No,Yes,403,22,90,30,No,Yes,Yes,Yes
+48,178,53,16.72768589824517,Male,AB+,Low,Low,peanuts,M0285,Dal Bhat,No,Yes,412,21,62,33,No,Yes,No,No
+47,178,75,23.671253629592222,Female,B+,High,Low,dairy,M0286,Salad,No,Yes,751,25,81,23,No,No,No,No
+59,179,87,27.15271058955713,Female,AB+,Low,Normal,seafood,M0287,Chicken Curry,Yes,No,522,17,90,12,Yes,Yes,No,No
+52,165,91,33.425160697887975,Female,B+,Low,Low,none,M0288,Salad,No,Yes,793,5,43,27,No,Yes,No,No
+24,189,81,22.67573696145125,Female,B-,High,Normal,peanuts,M0289,Salad,No,Yes,380,5,58,39,No,Yes,No,Yes
+33,168,88,31.17913832199547,Female,A+,Low,Normal,gluten,M0290,Momo,Yes,No,698,19,87,35,No,Yes,No,No
+43,167,94,33.70504499982072,Female,AB+,High,Low,gluten,M0291,Vegetable Soup,Yes,No,519,5,63,39,Yes,No,No,Yes
+65,150,95,42.22222222222222,Male,O-,Low,Normal,none,M0292,Chicken Curry,Yes,No,282,10,24,36,Yes,Yes,No,Yes
+69,163,85,31.992171327486922,Female,AB+,Normal,High,seafood,M0293,Salad,No,Yes,502,29,74,9,No,No,No,No
+66,151,89,39.03337572913469,Female,AB-,Normal,High,peanuts,M0294,Salad,Yes,No,461,17,49,20,Yes,No,Yes,No
+19,177,86,27.450604870886398,Male,O-,Low,Low,none,M0295,Chicken Curry,No,Yes,399,5,48,21,No,Yes,No,No
+18,179,82,25.592209980961893,Male,A+,Normal,High,seafood,M0296,Chicken Curry,Yes,No,439,9,45,36,Yes,No,No,No
+65,187,85,24.307243558580453,Female,AB-,High,Normal,peanuts,M0297,Dal Bhat,Yes,No,494,13,45,36,No,No,Yes,No
+29,153,52,22.21367849972233,Male,AB+,Normal,High,gluten,M0298,Momo,No,Yes,711,29,56,24,Yes,Yes,No,No
+22,150,58,25.77777777777778,Female,B+,Low,Low,peanuts,M0299,Chicken Curry,Yes,No,595,21,72,6,No,Yes,Yes,Yes
+54,157,57,23.124670372023203,Male,AB+,Low,Low,eggs,M0300,Chicken Curry,Yes,No,337,20,49,24,No,Yes,Yes,Yes
+49,178,82,25.88057063502083,Female,O+,High,Normal,dairy,M0301,Pizza,Yes,No,328,12,22,22,Yes,No,No,Yes
+26,188,55,15.56133997283839,Male,B-,Low,Low,peanuts,M0302,Vegetable Soup,Yes,No,248,21,62,5,Yes,No,Yes,No
+58,152,90,38.95429362880886,Male,A-,High,High,dairy,M0303,Chicken Curry,Yes,No,492,19,26,33,Yes,No,No,Yes
+52,181,88,26.861206922865602,Female,B+,Normal,Low,peanuts,M0304,Momo,No,Yes,735,28,68,33,Yes,No,No,Yes
+36,159,53,20.964360587002094,Female,O+,Normal,Normal,dairy,M0305,Vegetable Soup,No,Yes,510,5,92,23,Yes,Yes,Yes,Yes
+65,159,62,24.524346347059055,Female,O-,High,Low,eggs,M0306,Vegetable Soup,Yes,No,736,16,60,10,No,No,Yes,Yes
+33,168,98,34.72222222222223,Female,B-,High,High,gluten,M0307,Salad,No,Yes,433,9,96,12,No,Yes,Yes,Yes
+20,183,51,15.228881125145568,Female,A+,Low,Normal,seafood,M0308,Salad,No,Yes,408,28,98,28,Yes,Yes,No,Yes
+37,182,54,16.302378939741576,Male,B+,Normal,High,dairy,M0309,Salad,No,Yes,293,10,73,24,No,Yes,No,No
+41,172,93,31.435911303407252,Female,A-,High,Normal,eggs,M0310,Salad,Yes,No,526,29,88,18,No,Yes,Yes,No
+50,177,76,24.258674071946118,Female,B-,Normal,Low,dairy,M0311,Pizza,Yes,No,424,5,46,9,Yes,No,No,No
+41,181,81,24.724520008546747,Male,O-,High,Normal,gluten,M0312,Chicken Curry,Yes,No,210,29,27,38,No,Yes,No,Yes
+69,156,70,28.763971071663377,Male,AB-,Normal,Normal,dairy,M0313,Salad,No,Yes,528,5,51,20,No,No,Yes,No
+28,178,57,17.99015275849009,Female,AB-,Low,Low,eggs,M0314,Dal Bhat,No,Yes,211,14,83,11,Yes,Yes,Yes,No
+66,157,87,35.295549515193315,Male,A-,Normal,High,eggs,M0315,Salad,Yes,No,234,14,29,20,Yes,Yes,Yes,Yes
+25,150,57,25.333333333333332,Male,A+,Normal,Low,none,M0316,Chicken Curry,Yes,No,646,7,32,11,No,Yes,Yes,No
+53,152,99,42.84972299168975,Female,A+,Normal,Normal,gluten,M0317,Salad,No,Yes,651,21,82,31,Yes,No,Yes,Yes
+55,173,52,17.374452871796585,Male,O-,Normal,Low,none,M0318,Pizza,No,Yes,419,23,54,18,No,Yes,Yes,No
+57,172,93,31.435911303407252,Male,B+,Normal,Normal,gluten,M0319,Momo,Yes,No,640,15,80,18,Yes,Yes,Yes,Yes
+37,157,52,21.096190514828187,Female,O-,Low,Low,dairy,M0320,Momo,No,Yes,734,22,73,37,Yes,Yes,Yes,Yes
+52,186,71,20.522603769221874,Female,AB+,High,Low,eggs,M0321,Chicken Curry,No,Yes,794,6,27,37,Yes,Yes,Yes,No
+65,152,55,23.80540166204986,Male,A+,Normal,High,none,M0322,Momo,No,Yes,428,13,48,24,Yes,No,Yes,Yes
+42,182,51,15.396691220867044,Male,B-,Low,Normal,dairy,M0323,Momo,No,Yes,543,28,60,11,No,No,No,No
+52,177,72,22.981901752370007,Female,AB+,Normal,High,eggs,M0324,Dal Bhat,No,Yes,279,21,49,36,Yes,Yes,No,Yes
+42,157,93,37.72972534382733,Male,AB-,Normal,Normal,gluten,M0325,Chicken Curry,No,Yes,552,18,40,7,Yes,Yes,Yes,No
+46,183,51,15.228881125145568,Male,AB-,High,Low,eggs,M0326,Chicken Curry,No,Yes,595,8,95,33,No,No,No,No
+35,184,87,25.697069943289225,Male,O+,Normal,Normal,dairy,M0327,Momo,Yes,No,489,21,30,28,No,No,No,Yes
+63,181,66,20.1459051921492,Female,A-,Low,High,none,M0328,Momo,Yes,No,654,21,21,26,No,No,No,No
+35,173,84,28.06642386982525,Male,AB+,Low,High,none,M0329,Momo,No,Yes,327,16,69,10,No,Yes,No,No
+19,163,83,31.239414355075468,Male,A-,High,High,eggs,M0330,Vegetable Soup,No,Yes,742,24,60,28,Yes,No,No,No
+52,181,72,21.97735111870822,Female,O-,Normal,Normal,dairy,M0331,Pizza,No,Yes,558,22,85,27,No,Yes,No,Yes
+33,165,79,29.017447199265384,Male,AB+,Low,High,peanuts,M0332,Salad,Yes,No,726,7,22,14,Yes,No,Yes,Yes
+58,153,57,24.34960912469563,Male,O-,Normal,High,gluten,M0333,Pizza,Yes,No,512,15,99,20,No,No,Yes,No
+53,186,71,20.522603769221874,Female,O+,Normal,High,gluten,M0334,Chicken Curry,No,Yes,274,29,70,15,Yes,Yes,No,No
+50,170,93,32.17993079584775,Female,A+,Normal,Low,dairy,M0335,Dal Bhat,Yes,No,745,22,87,36,No,No,No,Yes
+21,163,85,31.992171327486922,Female,AB-,High,Low,peanuts,M0336,Salad,No,Yes,395,8,44,10,Yes,Yes,Yes,Yes
+50,180,54,16.666666666666664,Female,O+,Normal,Normal,none,M0337,Dal Bhat,No,Yes,228,21,49,28,Yes,No,No,No
+31,167,62,22.230987127541326,Male,AB-,Low,Normal,seafood,M0338,Vegetable Soup,No,Yes,215,22,30,37,No,Yes,No,Yes
+38,156,78,32.05128205128205,Male,A+,Normal,High,seafood,M0339,Chicken Curry,No,Yes,622,9,36,16,Yes,No,No,Yes
+65,159,80,31.644317867172973,Female,O-,Low,Low,dairy,M0340,Vegetable Soup,No,Yes,788,18,45,31,Yes,No,No,No
+37,156,96,39.44773175542406,Female,A+,Normal,High,peanuts,M0341,Chicken Curry,No,Yes,792,14,42,22,Yes,Yes,No,Yes
+25,182,65,19.623233908948194,Male,AB-,Low,High,peanuts,M0342,Dal Bhat,No,Yes,604,19,75,17,Yes,Yes,Yes,Yes
+24,172,91,30.75987020010817,Female,AB-,Low,Low,gluten,M0343,Dal Bhat,Yes,No,730,5,71,34,No,Yes,Yes,Yes
+20,170,79,27.33564013840831,Male,A-,Normal,Low,none,M0344,Dal Bhat,No,Yes,276,20,67,17,Yes,Yes,No,No
+34,168,65,23.030045351473927,Female,B-,Normal,Low,eggs,M0345,Chicken Curry,Yes,No,428,15,39,38,Yes,No,Yes,Yes
+50,168,61,21.612811791383223,Male,O+,Low,Normal,peanuts,M0346,Momo,No,Yes,496,27,21,34,No,No,No,No
+65,185,66,19.284149013878743,Female,AB+,High,Normal,eggs,M0347,Dal Bhat,No,Yes,709,24,50,29,No,No,No,Yes
+29,178,65,20.515086478979924,Female,AB-,Normal,High,seafood,M0348,Vegetable Soup,Yes,No,772,10,46,6,No,No,No,Yes
+68,167,61,21.872422819032593,Male,O+,High,Normal,eggs,M0349,Salad,Yes,No,737,28,21,22,Yes,No,No,No
+39,151,57,24.998903556861542,Female,A-,Normal,Low,none,M0350,Chicken Curry,No,Yes,782,26,97,9,Yes,No,No,No
+39,150,69,30.666666666666668,Male,A+,Normal,Low,none,M0351,Vegetable Soup,Yes,No,525,20,23,23,No,Yes,No,No
+63,154,52,21.926125822229718,Male,A-,Normal,Normal,eggs,M0352,Pizza,No,Yes,562,6,32,22,Yes,No,No,No
+47,169,65,22.758306781975424,Male,B+,Normal,High,dairy,M0353,Pizza,No,Yes,558,5,54,36,No,No,No,Yes
+55,160,79,30.859374999999993,Male,B+,High,High,peanuts,M0354,Salad,Yes,No,523,28,91,25,Yes,Yes,No,No
+55,151,94,41.226262006052366,Male,AB+,Normal,Normal,dairy,M0355,Momo,Yes,No,525,28,85,14,No,No,Yes,No
+62,152,72,31.16343490304709,Female,A-,Low,High,eggs,M0356,Dal Bhat,Yes,No,364,13,25,26,Yes,No,No,No
+68,172,77,26.027582477014604,Female,O-,Low,High,peanuts,M0357,Chicken Curry,Yes,No,772,26,50,17,No,No,Yes,Yes
+25,161,89,34.33509509663978,Male,AB+,High,High,gluten,M0358,Vegetable Soup,No,Yes,654,16,29,21,Yes,Yes,Yes,Yes
+44,169,54,18.906901018871892,Female,O-,Normal,Low,dairy,M0359,Dal Bhat,Yes,No,352,21,40,13,No,Yes,No,No
+44,154,69,29.094282341035587,Male,AB+,Low,Low,dairy,M0360,Vegetable Soup,Yes,No,326,29,93,28,Yes,No,Yes,No
+51,186,89,25.725517400855587,Female,B+,High,Normal,eggs,M0361,Chicken Curry,Yes,No,392,19,42,18,Yes,Yes,No,No
+38,187,93,26.59498412879979,Female,AB+,Normal,Low,seafood,M0362,Pizza,Yes,No,729,23,22,12,Yes,No,No,No
+47,179,50,15.605006085952374,Female,B+,Low,High,eggs,M0363,Dal Bhat,Yes,No,209,26,51,23,No,No,No,Yes
+50,158,79,31.64556962025316,Female,AB-,Low,Low,dairy,M0364,Salad,No,Yes,291,14,39,32,Yes,No,No,No
+45,183,70,20.902385858042937,Male,A+,High,Normal,peanuts,M0365,Momo,No,Yes,338,16,93,34,Yes,Yes,Yes,Yes
+64,184,69,20.380434782608695,Male,O-,Normal,Low,seafood,M0366,Salad,Yes,No,680,18,48,11,Yes,No,Yes,No
+50,171,55,18.80920625149619,Female,A-,Normal,High,eggs,M0367,Momo,Yes,No,648,13,71,30,No,No,No,No
+22,173,71,23.722810651876106,Female,AB-,Low,High,eggs,M0368,Vegetable Soup,No,Yes,532,17,65,15,Yes,No,Yes,Yes
+65,166,67,24.31412396574249,Male,AB-,Low,Normal,dairy,M0369,Dal Bhat,Yes,No,539,7,53,18,No,No,Yes,No
+36,159,57,22.54657648036074,Female,AB+,Low,Low,dairy,M0370,Dal Bhat,No,Yes,251,25,80,25,Yes,No,Yes,No
+21,179,88,27.46481071127618,Male,B+,Normal,Low,gluten,M0371,Momo,No,Yes,665,18,91,12,No,Yes,No,No
+52,172,81,27.379664683612766,Male,O+,High,Low,eggs,M0372,Pizza,Yes,No,674,25,90,7,No,No,Yes,No
+66,181,82,25.029760996306585,Male,O-,High,High,dairy,M0373,Chicken Curry,No,Yes,600,14,89,32,Yes,Yes,Yes,Yes
+34,166,65,23.588329220496444,Female,AB-,Normal,Normal,none,M0374,Salad,Yes,No,638,20,30,33,No,No,Yes,No
+61,166,61,22.136739730004358,Male,AB+,High,Low,seafood,M0375,Vegetable Soup,Yes,No,797,11,82,27,No,Yes,No,No
+45,163,87,32.74492829989838,Female,B-,Low,High,none,M0376,Salad,No,Yes,708,8,40,22,Yes,No,Yes,Yes
+47,158,83,33.247876942797625,Male,A+,High,High,seafood,M0377,Salad,No,Yes,352,24,22,39,No,No,Yes,No
+46,189,63,17.63668430335097,Female,A+,High,High,eggs,M0378,Vegetable Soup,Yes,No,713,27,29,17,No,Yes,No,Yes
+63,151,85,37.27906670760054,Female,O+,High,Low,gluten,M0379,Vegetable Soup,No,Yes,702,29,46,16,No,Yes,Yes,No
+23,174,82,27.08415906989034,Female,B+,Low,Low,dairy,M0380,Dal Bhat,Yes,No,205,15,31,9,No,No,No,No
+52,188,72,20.37120869171571,Male,AB+,Normal,Low,dairy,M0381,Salad,No,Yes,699,20,26,15,Yes,Yes,No,No
+58,158,99,39.65710623297548,Male,O-,Low,Low,dairy,M0382,Chicken Curry,No,Yes,317,24,36,15,No,Yes,No,Yes
+54,171,94,32.14664341164803,Female,B+,Normal,Low,eggs,M0383,Chicken Curry,Yes,No,684,8,84,35,No,No,No,Yes
+41,153,51,21.78649237472767,Female,A+,Normal,Low,seafood,M0384,Momo,Yes,No,667,26,83,35,Yes,No,No,No
+46,175,90,29.387755102040817,Female,B+,Normal,Low,dairy,M0385,Vegetable Soup,Yes,No,360,26,45,17,Yes,No,No,Yes
+66,178,70,22.093170054286073,Male,A+,High,Low,none,M0386,Dal Bhat,No,Yes,469,27,34,18,No,No,Yes,No
+63,183,51,15.228881125145568,Male,B+,High,Low,dairy,M0387,Chicken Curry,Yes,No,255,21,52,29,Yes,No,No,Yes
+48,172,76,25.689561925365066,Male,O+,Normal,High,eggs,M0388,Pizza,Yes,No,427,17,81,37,Yes,Yes,Yes,No
+52,186,58,16.76494392415308,Male,A-,Normal,Low,gluten,M0389,Dal Bhat,No,Yes,348,15,66,37,Yes,No,Yes,Yes
+50,160,50,19.531249999999996,Female,O+,High,Normal,none,M0390,Dal Bhat,No,Yes,245,7,54,19,Yes,Yes,No,No
+69,155,60,24.97398543184183,Female,O+,Low,High,dairy,M0391,Chicken Curry,Yes,No,343,13,84,20,Yes,No,Yes,Yes
+38,167,52,18.645344042454013,Male,A-,Normal,Low,dairy,M0392,Pizza,Yes,No,539,10,91,10,Yes,No,Yes,Yes
+49,170,72,24.913494809688583,Male,A-,Low,Normal,peanuts,M0393,Momo,Yes,No,612,26,95,29,Yes,Yes,Yes,Yes
+40,185,75,21.913805697589478,Female,AB-,High,Low,seafood,M0394,Chicken Curry,Yes,No,719,25,44,19,Yes,No,No,Yes
+50,187,53,15.156281277703107,Male,AB-,Normal,Normal,none,M0395,Pizza,No,Yes,543,15,76,8,Yes,Yes,Yes,No
+20,183,67,20.00656932126967,Male,AB+,Low,Normal,peanuts,M0396,Dal Bhat,No,Yes,586,20,51,8,No,Yes,Yes,No
+35,166,55,19.959355494266223,Male,O-,Low,Normal,gluten,M0397,Pizza,Yes,No,672,23,82,34,No,Yes,No,Yes
+42,186,84,24.280263614290668,Male,O-,Low,Normal,seafood,M0398,Dal Bhat,Yes,No,474,9,31,38,No,No,Yes,No
+59,174,71,23.450918219051392,Male,AB+,High,High,none,M0399,Chicken Curry,Yes,No,552,18,82,31,No,No,Yes,Yes
+48,187,92,26.309016557522373,Male,O+,High,High,dairy,M0400,Vegetable Soup,No,Yes,265,21,96,35,No,No,Yes,No
+20,161,64,24.690405462752206,Female,O+,Low,Normal,none,M0401,Chicken Curry,Yes,No,278,7,20,36,Yes,No,No,Yes
+57,172,71,23.99945916711736,Male,A+,Low,Low,dairy,M0402,Salad,Yes,No,797,8,70,13,Yes,No,Yes,No
+63,171,86,29.410758865975858,Male,A+,High,Normal,seafood,M0403,Salad,No,Yes,401,20,89,12,No,No,Yes,No
+41,170,91,31.487889273356405,Female,O-,Low,High,dairy,M0404,Salad,No,Yes,757,20,27,18,No,Yes,No,Yes
+67,176,61,19.692665289256198,Female,AB+,Low,Low,gluten,M0405,Chicken Curry,Yes,No,312,25,87,37,Yes,No,No,Yes
+49,180,96,29.629629629629626,Female,B-,High,High,eggs,M0406,Momo,Yes,No,290,29,24,27,No,No,No,Yes
+64,155,98,40.79084287200832,Male,AB-,Low,High,dairy,M0407,Chicken Curry,No,Yes,340,8,58,25,Yes,No,Yes,Yes
+39,176,91,29.3775826446281,Female,B-,Low,Low,gluten,M0408,Vegetable Soup,Yes,No,488,23,42,16,No,No,No,Yes
+40,189,87,24.355421180818006,Male,AB+,Low,Normal,eggs,M0409,Pizza,Yes,No,788,21,87,6,Yes,Yes,No,No
+19,183,67,20.00656932126967,Male,A+,High,Normal,seafood,M0410,Chicken Curry,No,Yes,610,17,71,17,No,Yes,No,Yes
+44,161,94,36.264033023417305,Male,O-,Low,Normal,seafood,M0411,Chicken Curry,No,Yes,576,26,23,8,Yes,Yes,Yes,No
+59,156,84,34.51676528599605,Female,O-,High,Normal,none,M0412,Dal Bhat,No,Yes,583,27,66,24,No,Yes,No,Yes
+19,159,79,31.24876389383331,Female,A+,High,Low,gluten,M0413,Dal Bhat,Yes,No,351,28,40,18,No,Yes,No,No
+43,166,73,26.491508201480624,Female,B-,Normal,Low,gluten,M0414,Dal Bhat,No,Yes,518,5,75,34,Yes,No,No,No
+34,175,91,29.714285714285715,Female,B+,Normal,Low,peanuts,M0415,Chicken Curry,No,Yes,568,16,85,33,Yes,Yes,No,Yes
+57,170,79,27.33564013840831,Female,B+,Low,High,peanuts,M0416,Momo,Yes,No,759,8,78,12,No,Yes,No,Yes
+50,177,63,20.109164033323754,Male,A+,High,Low,eggs,M0417,Pizza,Yes,No,661,15,26,16,No,No,Yes,No
+26,151,55,24.121749046094468,Male,B+,Normal,Normal,eggs,M0418,Pizza,No,Yes,211,9,68,30,Yes,No,Yes,No
+60,150,52,23.11111111111111,Male,A-,Low,High,peanuts,M0419,Vegetable Soup,No,Yes,355,6,35,6,Yes,Yes,No,Yes
+65,185,65,18.991964937910883,Male,AB+,Normal,Normal,eggs,M0420,Momo,Yes,No,676,21,36,18,Yes,No,No,No
+56,175,56,18.285714285714285,Female,AB+,Normal,Normal,dairy,M0421,Momo,Yes,No,600,12,94,10,No,No,No,No
+46,178,63,19.883853048857468,Female,A+,High,Low,peanuts,M0422,Pizza,No,Yes,376,10,53,35,No,Yes,Yes,No
+59,170,58,20.06920415224914,Male,O+,High,Low,gluten,M0423,Salad,No,Yes,540,25,52,21,Yes,No,Yes,No
+43,160,64,24.999999999999996,Female,AB-,Normal,Normal,dairy,M0424,Dal Bhat,Yes,No,256,13,45,29,No,Yes,Yes,No
+52,189,70,19.59631589261219,Female,B-,Normal,Normal,eggs,M0425,Dal Bhat,No,Yes,647,17,85,36,No,Yes,Yes,No
+67,160,84,32.81249999999999,Male,A+,High,High,seafood,M0426,Pizza,Yes,No,402,15,82,16,Yes,No,No,Yes
+42,185,51,14.901387874360847,Male,B+,Low,Low,none,M0427,Momo,No,Yes,401,20,60,17,No,Yes,No,Yes
+41,188,76,21.50294250792214,Female,B-,High,High,peanuts,M0428,Vegetable Soup,Yes,No,529,20,77,23,Yes,Yes,No,Yes
+30,189,51,14.277315864617453,Female,O+,Normal,High,seafood,M0429,Salad,Yes,No,562,6,98,29,Yes,No,No,Yes
+24,184,84,24.8109640831758,Male,B+,Low,High,eggs,M0430,Pizza,No,Yes,653,14,29,35,No,No,Yes,No
+53,183,67,20.00656932126967,Male,O-,Normal,Normal,gluten,M0431,Dal Bhat,No,Yes,555,16,34,29,No,No,No,Yes
+62,173,63,21.04981790236894,Male,AB-,Low,High,none,M0432,Chicken Curry,Yes,No,415,12,61,20,Yes,No,Yes,No
+37,171,69,23.59700420642249,Female,A-,Normal,High,seafood,M0433,Momo,No,Yes,754,15,76,27,Yes,Yes,Yes,No
+18,154,67,28.25096980941137,Male,B+,Low,Normal,none,M0434,Chicken Curry,No,Yes,222,14,36,18,Yes,No,No,Yes
+25,182,59,17.81185847119913,Male,A-,Low,Low,peanuts,M0435,Vegetable Soup,No,Yes,354,17,79,10,No,No,Yes,Yes
+63,185,74,21.62162162162162,Female,B-,Normal,Low,eggs,M0436,Pizza,Yes,No,385,29,28,29,Yes,Yes,Yes,No
+33,169,51,17.856517628934565,Female,A-,Low,High,gluten,M0437,Dal Bhat,No,Yes,448,21,55,27,Yes,Yes,No,Yes
+31,168,74,26.218820861678008,Female,B-,High,Normal,eggs,M0438,Salad,No,Yes,333,11,92,16,Yes,Yes,Yes,Yes
+29,184,82,24.22022684310019,Female,B-,Normal,Low,none,M0439,Chicken Curry,Yes,No,520,28,99,17,Yes,Yes,Yes,No
+68,166,85,30.84627667295689,Female,B-,High,High,seafood,M0440,Salad,No,Yes,589,7,55,38,No,No,No,No
+40,183,80,23.888440980620498,Male,B-,Normal,High,peanuts,M0441,Vegetable Soup,No,Yes,633,24,67,10,No,No,Yes,No
+32,158,63,25.236340330075304,Male,B-,Low,Normal,peanuts,M0442,Dal Bhat,Yes,No,221,17,70,12,Yes,Yes,Yes,No
+45,175,50,16.3265306122449,Female,B+,Low,High,eggs,M0443,Chicken Curry,Yes,No,799,23,89,12,No,Yes,No,No
+51,151,95,41.6648392614359,Female,B-,Low,Low,seafood,M0444,Vegetable Soup,No,Yes,324,11,93,37,No,Yes,Yes,No
+19,158,65,26.037493991347535,Female,B+,Normal,Normal,seafood,M0445,Salad,No,Yes,278,13,99,38,No,Yes,No,Yes
+49,158,95,38.05479891043102,Female,B-,High,Low,none,M0446,Salad,Yes,No,250,23,87,19,Yes,No,Yes,Yes
+40,189,52,14.557263234511913,Female,A-,High,Low,eggs,M0447,Chicken Curry,Yes,No,375,17,41,39,No,Yes,Yes,Yes
+39,166,84,30.48337930033387,Male,O-,Normal,Low,eggs,M0448,Dal Bhat,No,Yes,452,26,96,26,No,No,No,No
+68,150,90,40.0,Male,B-,Normal,High,dairy,M0449,Salad,No,Yes,445,12,99,27,Yes,Yes,No,No
+42,174,55,18.166204254194742,Male,O+,High,High,eggs,M0450,Pizza,No,Yes,305,26,25,26,Yes,No,Yes,Yes
+39,189,74,20.71610537219003,Male,B-,High,Low,peanuts,M0451,Vegetable Soup,Yes,No,392,22,45,9,No,No,No,Yes
+39,174,62,20.478266613819528,Female,B-,High,Low,none,M0452,Chicken Curry,No,Yes,515,27,94,35,No,No,Yes,Yes
+66,188,83,23.48347668628339,Male,A-,High,Normal,seafood,M0453,Momo,Yes,No,501,6,22,17,Yes,No,No,No
+69,184,57,16.836011342155007,Female,AB-,Normal,Normal,eggs,M0454,Momo,Yes,No,747,22,71,32,Yes,Yes,Yes,Yes
+59,152,70,30.297783933518005,Female,AB+,Normal,High,none,M0455,Dal Bhat,Yes,No,467,22,93,24,Yes,No,Yes,Yes
+23,186,83,23.991212856977683,Female,A-,Low,High,eggs,M0456,Pizza,No,Yes,369,15,79,37,Yes,Yes,Yes,Yes
+32,179,53,16.541306451109516,Male,O+,High,Normal,seafood,M0457,Salad,No,Yes,750,5,82,20,No,No,Yes,No
+60,187,74,21.161600274528865,Female,AB+,Low,Low,gluten,M0458,Momo,No,Yes,654,18,84,33,Yes,No,Yes,Yes
+54,183,64,19.1107527844964,Male,A+,Normal,High,seafood,M0459,Dal Bhat,Yes,No,491,20,71,27,No,Yes,No,Yes
+50,161,53,20.446742023841672,Male,A+,Normal,Low,seafood,M0460,Vegetable Soup,No,Yes,763,15,95,28,No,Yes,No,No
+25,168,94,33.30498866213152,Female,AB-,Low,Normal,seafood,M0461,Pizza,Yes,No,340,5,33,38,No,No,Yes,No
+61,186,61,17.632096196092032,Female,O+,High,High,eggs,M0462,Pizza,Yes,No,345,11,91,11,Yes,No,Yes,No
+61,166,81,29.3946871824648,Female,A-,High,High,dairy,M0463,Dal Bhat,Yes,No,624,20,87,8,Yes,Yes,No,No
+22,159,81,32.03987184051263,Male,B+,High,Normal,seafood,M0464,Dal Bhat,Yes,No,513,18,47,38,No,No,No,No
+56,161,77,29.705644072373747,Female,O+,High,High,peanuts,M0465,Salad,Yes,No,383,19,90,26,No,Yes,No,Yes
+21,165,62,22.77318640955005,Male,O-,Low,Normal,peanuts,M0466,Dal Bhat,Yes,No,327,18,29,9,No,Yes,No,Yes
+23,173,80,26.729927495071667,Female,AB+,Low,High,none,M0467,Salad,No,Yes,486,25,76,27,No,Yes,No,No
+62,168,63,22.321428571428577,Female,AB+,Normal,Normal,dairy,M0468,Salad,Yes,No,452,15,85,19,No,No,Yes,No
+49,157,69,27.993022029291247,Male,B-,High,High,none,M0469,Chicken Curry,No,Yes,585,20,69,35,Yes,No,Yes,No
+69,180,67,20.679012345679013,Male,A+,High,Low,peanuts,M0470,Pizza,Yes,No,429,23,33,13,Yes,Yes,No,No
+47,170,78,26.989619377162633,Male,AB-,High,Low,peanuts,M0471,Vegetable Soup,No,Yes,470,21,35,29,Yes,Yes,No,Yes
+64,166,55,19.959355494266223,Male,AB+,Low,Low,gluten,M0472,Pizza,No,Yes,614,10,73,29,No,Yes,No,Yes
+52,172,81,27.379664683612766,Male,O+,High,High,seafood,M0473,Pizza,No,Yes,397,15,62,25,No,Yes,No,No
+57,186,78,22.54595907041276,Male,AB+,Low,High,peanuts,M0474,Chicken Curry,No,Yes,522,21,61,13,Yes,No,No,No
+69,165,92,33.792470156106525,Female,AB-,High,Low,eggs,M0475,Salad,Yes,No,255,13,41,26,Yes,Yes,No,No
+33,155,51,21.227887617065555,Female,AB-,High,Low,eggs,M0476,Salad,Yes,No,402,22,87,27,No,No,No,No
+30,157,72,29.21010994360826,Male,AB-,Normal,Normal,none,M0477,Dal Bhat,Yes,No,337,21,38,8,Yes,Yes,No,Yes
+67,174,68,22.460034350640772,Female,O+,High,Normal,none,M0478,Chicken Curry,Yes,No,621,16,85,33,Yes,No,No,No
+59,167,80,28.685144680698485,Male,B+,High,Normal,seafood,M0479,Dal Bhat,No,Yes,256,27,58,19,Yes,No,Yes,No
+47,174,54,17.8359096313912,Female,B-,Normal,Low,seafood,M0480,Chicken Curry,No,Yes,761,26,92,5,No,No,No,Yes
+36,161,68,26.23355580417422,Female,A+,Low,Low,gluten,M0481,Dal Bhat,No,Yes,270,26,38,34,No,No,No,No
+34,164,83,30.859607376561577,Male,AB+,Low,Low,dairy,M0482,Momo,Yes,No,793,9,35,33,Yes,No,Yes,Yes
+36,175,59,19.26530612244898,Male,O+,High,Normal,none,M0483,Pizza,No,Yes,571,15,73,24,No,Yes,Yes,No
+45,175,74,24.163265306122447,Male,A-,Low,High,seafood,M0484,Pizza,Yes,No,799,8,44,37,Yes,Yes,Yes,No
+43,181,51,15.567290375751655,Female,A+,High,Low,none,M0485,Vegetable Soup,No,Yes,713,8,37,26,Yes,No,No,Yes
+54,159,60,23.73323840037973,Male,B+,Normal,High,seafood,M0486,Salad,No,Yes,283,7,42,17,No,Yes,No,No
+43,165,99,36.36363636363637,Female,O+,Normal,High,peanuts,M0487,Vegetable Soup,No,Yes,242,28,30,11,No,Yes,No,Yes
+40,156,80,32.87310979618672,Male,O-,High,High,none,M0488,Momo,No,Yes,332,27,58,12,No,Yes,No,Yes
+26,166,64,23.225431847873423,Female,O-,Normal,Normal,peanuts,M0489,Vegetable Soup,No,Yes,594,29,87,32,Yes,Yes,Yes,Yes
+29,172,58,19.60519199567334,Female,B-,Normal,High,none,M0490,Pizza,Yes,No,264,21,44,13,Yes,Yes,No,No
+18,175,72,23.510204081632654,Male,B-,High,Low,dairy,M0491,Salad,No,Yes,489,11,82,29,Yes,Yes,No,No
+18,170,68,23.529411764705884,Female,B+,High,Normal,gluten,M0492,Momo,Yes,No,575,8,49,20,No,Yes,Yes,Yes
+64,171,58,19.835162956123252,Female,B+,Normal,Low,eggs,M0493,Pizza,Yes,No,666,27,64,14,Yes,No,No,No
+51,156,84,34.51676528599605,Male,B-,Low,Low,eggs,M0494,Dal Bhat,Yes,No,412,17,80,15,Yes,Yes,No,No
+49,163,70,26.346494034400994,Female,AB+,Low,Normal,eggs,M0495,Chicken Curry,Yes,No,347,16,70,35,Yes,Yes,No,No
+65,164,58,21.564544913741823,Male,AB+,High,Low,peanuts,M0496,Momo,Yes,No,772,5,28,16,Yes,Yes,No,Yes
+42,156,77,31.640368178829714,Male,O+,High,Low,seafood,M0497,Salad,Yes,No,670,25,95,35,No,No,Yes,Yes
+57,158,95,38.05479891043102,Male,A-,Low,Normal,eggs,M0498,Vegetable Soup,Yes,No,348,23,21,18,No,No,Yes,No
+62,157,56,22.7189744005842,Male,O+,Normal,Low,dairy,M0499,Vegetable Soup,Yes,No,287,25,24,36,No,Yes,Yes,Yes
+18,172,65,21.971335857220122,Female,A-,Low,High,eggs,M0500,Momo,No,Yes,523,24,81,21,Yes,No,Yes,No
+33,178,65,20.515086478979924,Female,B+,Low,Low,none,M0501,Salad,No,Yes,595,22,88,39,Yes,No,No,No
+56,167,82,29.402273297715947,Female,A+,Low,High,peanuts,M0502,Momo,Yes,No,603,15,71,5,Yes,Yes,No,No
+22,180,53,16.358024691358022,Male,O+,Low,Low,none,M0503,Salad,Yes,No,281,24,24,33,No,No,No,Yes
+39,179,53,16.541306451109516,Female,O+,High,Normal,none,M0504,Vegetable Soup,Yes,No,485,7,78,8,No,Yes,Yes,Yes
+46,188,88,24.898143956541425,Female,A-,High,Normal,none,M0505,Pizza,No,Yes,581,21,87,27,No,No,Yes,No
+20,184,89,26.287807183364837,Male,AB-,Normal,Low,gluten,M0506,Dal Bhat,No,Yes,469,16,28,32,No,Yes,Yes,Yes
+29,167,66,23.66524436157625,Male,B+,Normal,Normal,gluten,M0507,Pizza,Yes,No,491,14,41,20,No,No,No,No
+43,188,86,24.332277048438208,Female,B+,Normal,Low,seafood,M0508,Dal Bhat,Yes,No,652,12,46,16,Yes,Yes,No,Yes
+33,166,88,31.934968790825955,Male,O-,Normal,Normal,peanuts,M0509,Vegetable Soup,No,Yes,223,19,29,25,No,Yes,Yes,Yes
+68,163,78,29.357521924046825,Male,AB-,Low,High,dairy,M0510,Pizza,No,Yes,510,9,99,21,No,No,Yes,Yes
+54,180,85,26.234567901234566,Male,A-,High,Low,dairy,M0511,Pizza,Yes,No,660,8,80,17,No,Yes,No,No
+39,173,87,29.06879615089044,Male,B+,High,High,dairy,M0512,Momo,Yes,No,407,25,70,36,Yes,Yes,No,No
+46,184,88,25.99243856332703,Female,AB-,Normal,High,none,M0513,Chicken Curry,Yes,No,637,24,29,19,No,No,No,No
+31,183,99,29.56194571351787,Male,B-,Normal,Low,gluten,M0514,Vegetable Soup,Yes,No,737,23,25,16,No,Yes,Yes,Yes
+45,152,86,37.22299168975069,Male,AB-,Low,High,peanuts,M0515,Salad,No,Yes,535,25,81,19,No,Yes,Yes,No
+22,186,84,24.280263614290668,Male,AB+,Low,Low,none,M0516,Vegetable Soup,No,Yes,621,8,24,38,Yes,No,Yes,No
+64,189,56,15.677052714089752,Male,O-,Normal,High,gluten,M0517,Salad,Yes,No,520,19,89,10,Yes,Yes,Yes,No
+66,175,76,24.816326530612244,Male,B-,High,Low,gluten,M0518,Salad,Yes,No,696,21,82,21,No,No,No,No
+47,172,77,26.027582477014604,Male,A+,High,Low,eggs,M0519,Dal Bhat,Yes,No,786,16,75,24,No,Yes,No,Yes
+63,188,71,20.088275237664103,Male,O+,High,Normal,eggs,M0520,Salad,No,Yes,362,7,78,13,No,No,No,Yes
+69,164,63,23.423557406305775,Male,O-,Normal,Low,peanuts,M0521,Salad,Yes,No,740,14,82,9,No,No,Yes,No
+22,153,56,23.92242299970097,Female,A+,High,Low,peanuts,M0522,Momo,Yes,No,364,19,78,27,Yes,Yes,No,Yes
+29,178,86,27.143037495265748,Male,O+,Low,High,peanuts,M0523,Pizza,Yes,No,765,14,70,37,No,No,No,Yes
+33,171,71,24.280975342840534,Female,AB+,Low,Low,none,M0524,Vegetable Soup,No,Yes,494,28,69,18,Yes,Yes,No,Yes
+43,174,54,17.8359096313912,Male,AB-,Normal,Normal,seafood,M0525,Vegetable Soup,Yes,No,241,27,23,21,No,Yes,No,Yes
+43,162,51,19.43301326017375,Male,B+,Low,High,peanuts,M0526,Salad,No,Yes,484,22,67,23,Yes,No,No,Yes
+65,167,76,27.250887446663558,Male,B-,Normal,High,eggs,M0527,Chicken Curry,Yes,No,586,5,51,37,Yes,Yes,Yes,No
+38,182,70,21.132713440405748,Male,A-,High,Normal,seafood,M0528,Vegetable Soup,Yes,No,337,7,70,5,No,Yes,No,Yes
+56,165,87,31.95592286501378,Female,B-,High,High,none,M0529,Salad,Yes,No,386,25,71,17,Yes,No,No,No
+53,151,64,28.068944344546292,Male,AB+,High,High,seafood,M0530,Dal Bhat,No,Yes,630,16,93,31,No,Yes,Yes,No
+50,184,70,20.6758034026465,Male,A+,Low,High,dairy,M0531,Dal Bhat,Yes,No,753,5,53,10,Yes,Yes,Yes,No
+47,183,59,17.617725223207618,Female,A-,Normal,High,seafood,M0532,Dal Bhat,Yes,No,615,7,55,10,Yes,No,No,Yes
+54,179,72,22.47120876377142,Female,B+,High,Normal,peanuts,M0533,Salad,No,Yes,625,7,89,37,No,Yes,No,Yes
+40,162,88,33.53147386069196,Male,AB+,Normal,Normal,none,M0534,Momo,No,Yes,615,9,62,34,No,Yes,No,Yes
+27,162,54,20.576131687242793,Female,A-,High,High,peanuts,M0535,Chicken Curry,No,Yes,225,23,35,39,Yes,No,No,Yes
+22,167,50,17.92821542543655,Female,AB+,Low,High,eggs,M0536,Salad,Yes,No,570,29,78,27,Yes,Yes,Yes,No
+53,181,62,18.924941241109856,Female,AB-,Low,Normal,dairy,M0537,Momo,No,Yes,584,5,72,14,No,Yes,No,No
+51,181,70,21.36686914318855,Male,AB+,Normal,Normal,eggs,M0538,Momo,Yes,No,255,8,38,23,No,No,Yes,No
+69,184,75,22.152646502835537,Male,B+,Low,Normal,peanuts,M0539,Vegetable Soup,No,Yes,452,8,60,32,No,Yes,No,Yes
+48,188,99,28.010411951109102,Male,O-,Low,High,peanuts,M0540,Salad,No,Yes,305,21,66,27,Yes,Yes,No,No
+27,178,94,29.667971215755585,Female,O+,Normal,High,peanuts,M0541,Salad,No,Yes,329,18,73,8,No,No,No,No
+36,178,70,22.093170054286073,Male,A-,High,Low,gluten,M0542,Momo,Yes,No,575,22,74,24,No,No,Yes,No
+49,165,67,24.609733700642796,Female,AB-,Low,Normal,dairy,M0543,Momo,Yes,No,507,5,38,23,Yes,Yes,No,Yes
+18,159,86,34.01764170721095,Male,B+,Normal,High,peanuts,M0544,Momo,Yes,No,290,26,81,31,No,Yes,No,No
+22,179,94,29.33741144159046,Male,AB+,Low,Normal,peanuts,M0545,Vegetable Soup,Yes,No,592,20,78,38,No,No,Yes,No
+62,174,81,26.7538644470868,Female,AB-,Low,High,eggs,M0546,Salad,Yes,No,733,7,84,8,No,Yes,No,Yes
+21,188,85,24.049343594386603,Male,B+,Low,Normal,eggs,M0547,Momo,Yes,No,309,27,87,11,No,Yes,Yes,No
+33,169,66,23.1084345786212,Female,O-,Low,High,peanuts,M0548,Dal Bhat,Yes,No,760,25,47,11,Yes,Yes,No,Yes
+41,154,84,35.41912632821724,Female,AB-,Normal,Low,none,M0549,Salad,Yes,No,784,13,37,30,No,No,Yes,No
+33,150,98,43.55555555555556,Male,AB-,Normal,Low,gluten,M0550,Vegetable Soup,Yes,No,539,27,45,30,No,Yes,Yes,Yes
+19,179,60,18.726007303142847,Female,O+,Normal,Normal,eggs,M0551,Dal Bhat,No,Yes,764,8,38,23,No,Yes,Yes,Yes
+66,152,70,30.297783933518005,Male,B-,Low,High,none,M0552,Pizza,No,Yes,555,25,74,13,No,No,No,Yes
+45,163,75,28.228386465429637,Male,A-,Low,High,gluten,M0553,Salad,Yes,No,367,9,76,24,No,No,Yes,No
+49,179,53,16.541306451109516,Female,O+,Low,Normal,peanuts,M0554,Pizza,Yes,No,756,15,25,20,No,No,Yes,No
+44,153,83,35.45644837455679,Male,A+,Normal,High,dairy,M0555,Momo,Yes,No,651,25,20,21,Yes,Yes,No,Yes
+37,167,97,34.78073792534691,Female,A-,Low,Normal,seafood,M0556,Vegetable Soup,Yes,No,304,13,27,26,Yes,Yes,Yes,Yes
+41,186,67,19.366400739969936,Male,O+,High,High,seafood,M0557,Momo,No,Yes,349,7,70,17,Yes,No,No,Yes
+29,174,89,29.396221429515126,Male,AB+,Low,Normal,peanuts,M0558,Vegetable Soup,No,Yes,345,10,44,16,No,Yes,No,Yes
+67,150,84,37.333333333333336,Male,A-,High,High,eggs,M0559,Chicken Curry,Yes,No,498,28,66,14,No,Yes,Yes,Yes
+52,164,90,33.462224866151104,Male,A-,Low,Normal,none,M0560,Momo,No,Yes,366,15,74,5,No,Yes,Yes,Yes
+50,158,78,31.244992789617044,Male,B+,Normal,High,dairy,M0561,Pizza,No,Yes,247,13,83,36,Yes,Yes,No,Yes
+50,164,78,29.000594883997625,Female,AB+,Low,Low,gluten,M0562,Vegetable Soup,Yes,No,438,19,29,34,No,No,Yes,Yes
+68,173,87,29.06879615089044,Female,A+,High,High,peanuts,M0563,Momo,Yes,No,206,27,75,12,Yes,No,Yes,Yes
+60,153,91,38.87393737451408,Female,B-,High,Normal,dairy,M0564,Salad,Yes,No,663,7,31,25,No,Yes,Yes,Yes
+54,161,70,27.005130974885226,Female,AB-,Low,Low,dairy,M0565,Vegetable Soup,Yes,No,652,5,52,26,No,No,Yes,Yes
+29,186,91,26.303618915481554,Female,O-,High,High,eggs,M0566,Vegetable Soup,No,Yes,570,24,90,22,Yes,Yes,No,Yes
+20,186,62,17.921146953405014,Female,O+,High,Low,gluten,M0567,Momo,Yes,No,748,26,36,6,Yes,Yes,No,No
+18,155,98,40.79084287200832,Male,B+,Normal,High,dairy,M0568,Chicken Curry,No,Yes,686,23,80,13,Yes,No,Yes,Yes
+50,188,90,25.46401086464464,Male,O+,Low,Low,eggs,M0569,Momo,Yes,No,410,18,29,7,Yes,No,No,No
+57,173,66,22.052190183434128,Female,A+,Low,Normal,none,M0570,Pizza,No,Yes,364,21,50,30,Yes,Yes,Yes,No
+27,160,58,22.656249999999996,Female,AB-,Low,High,eggs,M0571,Pizza,Yes,No,324,26,79,25,Yes,Yes,Yes,No
+60,162,90,34.293552812071326,Male,A+,High,High,none,M0572,Vegetable Soup,Yes,No,536,18,89,34,No,Yes,Yes,Yes
+61,183,50,14.930275612887812,Male,A-,Low,Normal,none,M0573,Vegetable Soup,No,Yes,391,21,36,32,Yes,Yes,Yes,No
+46,174,51,16.84502576298058,Male,O-,Low,Low,dairy,M0574,Momo,No,Yes,413,29,69,30,No,No,No,Yes
+30,156,97,39.85864562787639,Female,A+,Normal,Normal,eggs,M0575,Pizza,No,Yes,773,18,56,38,No,No,Yes,No
+29,153,78,33.320517749583495,Female,O+,Normal,Normal,none,M0576,Pizza,Yes,No,527,16,81,12,No,Yes,No,Yes
+48,157,82,33.26706965799829,Female,AB+,Normal,Low,gluten,M0577,Chicken Curry,No,Yes,580,20,99,14,No,Yes,Yes,Yes
+63,169,59,20.65754000210077,Male,AB+,High,Normal,dairy,M0578,Salad,No,Yes,777,5,91,18,No,No,No,No
+19,178,99,31.246054791061734,Male,A-,Low,High,eggs,M0579,Chicken Curry,No,Yes,438,17,96,19,Yes,Yes,No,No
+68,159,89,35.20430362722993,Female,B-,Normal,High,eggs,M0580,Dal Bhat,No,Yes,731,10,48,21,Yes,No,No,Yes
+67,183,70,20.902385858042937,Female,O+,Normal,High,seafood,M0581,Chicken Curry,No,Yes,281,21,51,22,Yes,Yes,No,No
+52,175,77,25.142857142857142,Male,O+,Normal,Normal,eggs,M0582,Momo,No,Yes,562,16,99,36,No,No,Yes,Yes
+40,152,60,25.969529085872576,Male,A+,Low,High,dairy,M0583,Salad,No,Yes,704,27,30,27,Yes,Yes,No,Yes
+34,155,83,34.54734651404786,Male,O-,Low,High,gluten,M0584,Momo,No,Yes,401,23,25,27,No,Yes,Yes,Yes
+43,154,57,24.034407151290267,Male,O+,Low,High,eggs,M0585,Dal Bhat,No,Yes,703,10,54,39,No,Yes,No,No
+25,154,71,29.93759487265981,Female,B+,High,High,seafood,M0586,Salad,Yes,No,236,11,52,19,No,No,No,Yes
+46,172,57,19.2671714440238,Male,B-,High,High,dairy,M0587,Vegetable Soup,Yes,No,788,5,37,28,No,No,No,Yes
+43,158,98,39.25652940233936,Male,A+,Normal,High,none,M0588,Pizza,No,Yes,601,5,56,32,Yes,Yes,Yes,Yes
+27,184,64,18.90359168241966,Male,B+,Low,Normal,peanuts,M0589,Chicken Curry,Yes,No,375,9,32,20,Yes,Yes,No,Yes
+43,169,66,23.1084345786212,Female,A-,Normal,High,peanuts,M0590,Momo,Yes,No,744,10,93,20,Yes,Yes,Yes,No
+51,184,72,21.266540642722116,Female,AB+,Low,High,none,M0591,Dal Bhat,No,Yes,769,20,83,10,Yes,Yes,Yes,No
+68,167,73,26.175194521137367,Male,A-,Low,Low,eggs,M0592,Pizza,No,Yes,666,29,20,6,Yes,No,Yes,No
+58,166,94,34.11235302656409,Male,AB+,Low,Normal,peanuts,M0593,Chicken Curry,No,Yes,400,20,82,17,No,No,No,No
+24,173,68,22.720438370810918,Male,A-,High,Normal,peanuts,M0594,Pizza,No,Yes,739,18,53,13,Yes,No,No,Yes
+21,152,54,23.372576177285318,Female,O+,High,Normal,none,M0595,Chicken Curry,No,Yes,746,5,29,38,No,Yes,No,Yes
+67,181,81,24.724520008546747,Female,B+,Low,Normal,eggs,M0596,Vegetable Soup,No,Yes,593,17,26,21,No,Yes,No,Yes
+62,184,93,27.469281663516067,Female,AB+,Normal,High,eggs,M0597,Salad,Yes,No,241,24,75,31,No,No,No,Yes
+28,187,50,14.298378563870855,Male,A+,Low,High,none,M0598,Pizza,No,Yes,796,14,99,33,Yes,Yes,No,Yes
+46,162,72,27.43484224965706,Female,B+,Low,Low,eggs,M0599,Pizza,Yes,No,592,28,56,26,No,No,No,Yes
+53,174,86,28.405337561104506,Male,A+,Normal,Low,eggs,M0600,Pizza,No,Yes,640,14,48,28,No,No,Yes,No
+42,158,57,22.832879346258608,Male,B+,Low,Normal,dairy,M0601,Salad,No,Yes,705,13,31,11,Yes,No,No,Yes
+38,153,62,26.48553974966893,Male,B+,Normal,Low,dairy,M0602,Dal Bhat,Yes,No,519,17,36,38,No,No,Yes,Yes
+53,163,57,21.453573713726524,Female,A-,High,Low,none,M0603,Chicken Curry,No,Yes,752,7,67,16,No,Yes,Yes,Yes
+27,186,72,20.811654526534856,Male,AB+,High,Normal,gluten,M0604,Vegetable Soup,No,Yes,414,22,45,27,No,No,No,No
+54,183,92,27.471707127713575,Female,AB+,Normal,Normal,peanuts,M0605,Pizza,Yes,No,270,24,31,19,Yes,Yes,No,Yes
+26,160,50,19.531249999999996,Female,O-,High,Low,dairy,M0606,Salad,No,Yes,767,6,40,37,No,No,Yes,Yes
+41,152,94,40.68559556786703,Male,B+,High,High,peanuts,M0607,Dal Bhat,Yes,No,435,21,61,17,No,No,Yes,Yes
+52,177,73,23.301094832264035,Male,O+,Normal,Low,seafood,M0608,Chicken Curry,No,Yes,480,23,80,27,Yes,No,No,No
+66,178,84,26.511804065143288,Female,O+,High,Low,none,M0609,Salad,No,Yes,361,27,77,36,Yes,No,Yes,Yes
+52,158,73,29.242108636436463,Male,A+,Low,High,gluten,M0610,Vegetable Soup,Yes,No,390,17,73,39,No,Yes,Yes,Yes
+65,152,66,28.566481994459835,Female,A+,Low,High,seafood,M0611,Vegetable Soup,No,Yes,208,17,53,5,Yes,Yes,Yes,No
+53,174,54,17.8359096313912,Male,A-,Normal,Normal,seafood,M0612,Chicken Curry,Yes,No,259,5,26,9,Yes,Yes,Yes,Yes
+35,183,69,20.603780345785182,Female,B+,High,Normal,eggs,M0613,Pizza,Yes,No,424,6,54,17,Yes,Yes,No,No
+66,161,70,27.005130974885226,Female,A+,Low,Low,seafood,M0614,Vegetable Soup,Yes,No,781,5,34,9,Yes,No,No,Yes
+56,158,89,35.65133792661432,Female,A+,Low,High,none,M0615,Dal Bhat,No,Yes,486,28,84,36,Yes,Yes,Yes,No
+49,164,80,29.744199881023206,Female,B-,High,Normal,dairy,M0616,Salad,No,Yes,368,9,44,25,Yes,Yes,Yes,Yes
+41,189,95,26.595000139973685,Male,B+,High,Low,none,M0617,Dal Bhat,Yes,No,261,28,78,28,Yes,No,Yes,Yes
+40,174,85,28.075042938300964,Male,AB-,Low,High,dairy,M0618,Pizza,No,Yes,548,7,98,22,No,Yes,No,No
+49,154,60,25.2993759487266,Female,A-,Low,Low,seafood,M0619,Dal Bhat,No,Yes,641,11,25,25,Yes,Yes,No,Yes
+54,160,64,24.999999999999996,Female,A+,Normal,Normal,seafood,M0620,Dal Bhat,No,Yes,213,28,71,14,Yes,Yes,Yes,Yes
+29,183,68,20.305174833527424,Male,A-,Normal,Normal,gluten,M0621,Momo,Yes,No,363,26,98,28,Yes,Yes,Yes,No
+66,173,56,18.710949246550168,Male,AB+,Low,High,dairy,M0622,Dal Bhat,No,Yes,619,17,40,25,No,No,Yes,Yes
+30,164,77,28.628792385484836,Male,A-,Normal,Low,seafood,M0623,Chicken Curry,Yes,No,719,27,90,29,Yes,No,No,No
+40,187,92,26.309016557522373,Male,AB-,Low,High,eggs,M0624,Salad,No,Yes,747,22,51,27,Yes,Yes,Yes,Yes
+42,157,54,21.907582457706194,Male,O+,Low,Normal,peanuts,M0625,Momo,No,Yes,759,28,72,26,No,No,Yes,No
+52,154,54,22.76943835385394,Male,AB-,Normal,Normal,gluten,M0626,Salad,Yes,No,796,25,78,8,Yes,Yes,Yes,Yes
+58,175,79,25.79591836734694,Female,O+,Normal,Low,none,M0627,Salad,No,Yes,227,11,88,38,No,Yes,Yes,Yes
+47,167,81,29.043708989207214,Male,A-,High,Low,gluten,M0628,Pizza,Yes,No,645,5,81,10,No,Yes,Yes,No
+34,155,57,23.725286160249738,Male,O+,High,Low,peanuts,M0629,Pizza,No,Yes,407,9,23,32,Yes,No,No,Yes
+66,186,59,17.05399468146606,Female,AB+,High,High,dairy,M0630,Momo,Yes,No,669,21,37,35,No,No,No,No
+37,162,87,33.15043438500228,Male,B+,Low,Low,none,M0631,Vegetable Soup,No,Yes,303,12,75,39,Yes,No,No,No
+65,177,96,30.642535669826675,Male,O+,Normal,Low,none,M0632,Pizza,No,Yes,625,19,43,27,Yes,No,Yes,No
+42,154,81,34.15415753078091,Male,O+,Low,Normal,dairy,M0633,Pizza,No,Yes,300,24,85,10,No,No,No,Yes
+39,162,97,36.96082914189909,Male,A-,Normal,Normal,gluten,M0634,Pizza,Yes,No,740,8,32,20,No,No,Yes,Yes
+30,166,77,27.94309769197271,Male,AB+,Low,Low,seafood,M0635,Salad,Yes,No,721,6,81,6,Yes,Yes,No,Yes
+36,189,66,18.47652641303435,Female,O-,High,Low,gluten,M0636,Momo,Yes,No,305,9,73,28,Yes,No,No,No
+66,181,80,24.41927902078691,Male,O-,High,Normal,peanuts,M0637,Salad,No,Yes,476,5,34,21,No,Yes,Yes,No
+53,178,57,17.99015275849009,Female,O-,High,Low,eggs,M0638,Chicken Curry,Yes,No,264,29,88,5,Yes,Yes,Yes,No
+29,152,89,38.52146814404432,Female,O-,Low,High,seafood,M0639,Salad,Yes,No,387,9,22,10,Yes,No,Yes,Yes
+58,189,74,20.71610537219003,Male,B+,Normal,High,gluten,M0640,Chicken Curry,Yes,No,516,10,56,9,Yes,Yes,No,No
+36,183,58,17.319119710949863,Female,AB-,Normal,High,eggs,M0641,Dal Bhat,Yes,No,337,6,56,33,No,Yes,Yes,Yes
+29,189,51,14.277315864617453,Male,A-,High,Low,eggs,M0642,Dal Bhat,Yes,No,542,5,22,16,Yes,Yes,No,Yes
+26,176,64,20.66115702479339,Female,A-,High,Normal,dairy,M0643,Chicken Curry,Yes,No,304,8,82,7,Yes,No,No,Yes
+24,162,99,37.722908093278456,Female,B-,High,Low,peanuts,M0644,Chicken Curry,Yes,No,745,11,54,5,Yes,No,No,Yes
+45,182,52,15.698587127158554,Male,AB+,High,Low,peanuts,M0645,Salad,Yes,No,579,26,71,31,No,Yes,Yes,Yes
+31,155,98,40.79084287200832,Male,O-,Normal,Normal,peanuts,M0646,Chicken Curry,Yes,No,309,5,47,28,No,No,Yes,Yes
+48,173,85,28.40054796351365,Male,B+,Low,Normal,seafood,M0647,Momo,Yes,No,744,5,37,23,No,Yes,Yes,Yes
+69,168,53,18.77834467120182,Male,AB+,Low,Normal,none,M0648,Dal Bhat,No,Yes,553,12,55,12,Yes,No,No,Yes
+36,165,63,23.140495867768596,Male,O-,Low,High,seafood,M0649,Dal Bhat,No,Yes,516,24,52,6,No,Yes,No,No
+64,189,90,25.195263290501387,Female,B+,Low,Low,gluten,M0650,Vegetable Soup,Yes,No,465,20,83,34,Yes,Yes,Yes,Yes
+33,177,90,28.72737719046251,Female,AB+,High,Normal,eggs,M0651,Chicken Curry,No,Yes,264,25,45,34,No,No,No,Yes
+22,182,74,22.34029706557179,Female,A-,High,Low,eggs,M0652,Pizza,No,Yes,532,17,67,36,Yes,No,No,No
+52,162,99,37.722908093278456,Female,A-,High,High,none,M0653,Pizza,Yes,No,712,27,59,5,No,No,No,No
+29,174,59,19.487382745408905,Female,AB-,Low,High,gluten,M0654,Chicken Curry,Yes,No,332,28,36,17,Yes,No,Yes,No
+42,185,70,20.45288531775018,Female,A+,High,Normal,none,M0655,Momo,Yes,No,791,27,59,15,Yes,No,No,No
+69,176,85,27.44059917355372,Female,AB-,High,Normal,eggs,M0656,Pizza,No,Yes,739,22,26,14,No,Yes,No,Yes
+38,187,61,17.444021847922443,Male,O+,Normal,Low,seafood,M0657,Vegetable Soup,Yes,No,734,24,76,30,Yes,Yes,Yes,No
+53,156,76,31.22945430637738,Male,AB-,Normal,Normal,peanuts,M0658,Chicken Curry,No,Yes,695,14,27,24,No,Yes,Yes,No
+40,154,89,37.52740765727779,Female,O-,High,Low,eggs,M0659,Momo,Yes,No,568,16,75,21,No,No,Yes,No
+33,180,51,15.74074074074074,Female,B-,Normal,Normal,dairy,M0660,Momo,No,Yes,298,5,50,21,Yes,No,Yes,No
+56,172,62,20.9572742022715,Male,AB+,Normal,Low,peanuts,M0661,Salad,No,Yes,516,14,78,8,Yes,Yes,Yes,Yes
+62,159,81,32.03987184051263,Male,B-,High,Low,eggs,M0662,Momo,Yes,No,322,13,77,9,No,Yes,Yes,No
+59,181,80,24.41927902078691,Male,A+,High,Low,seafood,M0663,Pizza,Yes,No,519,7,31,27,No,Yes,No,No
+56,179,65,20.286507911738084,Male,O+,High,Low,none,M0664,Pizza,No,Yes,792,23,67,14,No,Yes,No,No
+31,188,81,22.917609778180175,Female,AB+,High,High,peanuts,M0665,Chicken Curry,No,Yes,694,13,50,32,Yes,No,No,No
+48,180,81,25.0,Male,B+,Low,Low,seafood,M0666,Chicken Curry,Yes,No,656,14,82,37,No,Yes,No,Yes
+22,167,83,29.760837606224676,Female,O-,Low,Normal,gluten,M0667,Momo,Yes,No,721,23,93,30,Yes,No,Yes,No
+52,185,60,17.531044558071585,Female,O+,High,High,dairy,M0668,Vegetable Soup,No,Yes,719,20,58,33,Yes,Yes,No,No
+40,151,59,25.876058067628612,Female,A-,Normal,High,peanuts,M0669,Dal Bhat,Yes,No,514,28,95,31,No,No,Yes,No
+46,163,64,24.088223117166624,Male,A+,High,Low,none,M0670,Salad,No,Yes,741,22,39,22,No,No,Yes,Yes
+60,162,66,25.14860539551897,Male,O+,High,High,gluten,M0671,Dal Bhat,Yes,No,678,18,67,14,Yes,No,No,No
+28,178,89,28.089887640449437,Female,O-,Normal,Low,seafood,M0672,Momo,Yes,No,219,7,90,9,Yes,No,No,No
+35,161,67,25.847768218818715,Female,AB-,Low,Normal,dairy,M0673,Momo,Yes,No,759,6,73,14,Yes,Yes,Yes,Yes
+64,188,58,16.410140334993212,Female,O+,High,Low,none,M0674,Dal Bhat,No,Yes,329,5,97,25,Yes,Yes,Yes,No
+29,151,74,32.45471689838165,Male,AB-,High,High,seafood,M0675,Salad,Yes,No,492,22,94,28,No,Yes,Yes,Yes
+26,181,89,27.16644791062544,Female,O-,Low,Normal,seafood,M0676,Dal Bhat,No,Yes,331,28,90,7,Yes,No,Yes,Yes
+27,162,63,24.005486968449926,Male,A-,Low,Low,peanuts,M0677,Chicken Curry,Yes,No,555,13,48,35,No,Yes,No,No
+61,176,74,23.889462809917354,Female,AB+,Normal,Normal,peanuts,M0678,Pizza,No,Yes,253,17,93,6,No,Yes,Yes,No
+34,166,99,35.9268398896792,Female,B+,Low,Normal,none,M0679,Vegetable Soup,No,Yes,586,6,92,6,No,Yes,No,Yes
+55,189,71,19.87626326250665,Female,A-,Low,High,eggs,M0680,Chicken Curry,Yes,No,464,11,67,38,Yes,No,Yes,Yes
+24,180,79,24.382716049382715,Male,AB-,Low,Normal,eggs,M0681,Pizza,No,Yes,414,20,93,24,Yes,No,Yes,No
+63,183,69,20.603780345785182,Male,AB-,Normal,High,seafood,M0682,Vegetable Soup,No,Yes,659,25,75,37,No,No,Yes,Yes
+30,173,70,23.38868655818771,Female,B+,Low,Normal,peanuts,M0683,Vegetable Soup,No,Yes,657,23,36,8,No,Yes,No,Yes
+57,184,93,27.469281663516067,Male,AB+,Low,Low,dairy,M0684,Vegetable Soup,No,Yes,242,29,28,15,No,Yes,Yes,No
+59,155,81,33.71488033298647,Female,O+,Normal,Normal,dairy,M0685,Momo,Yes,No,785,19,53,9,No,Yes,No,Yes
+26,168,95,33.6592970521542,Male,B+,Low,Low,seafood,M0686,Vegetable Soup,Yes,No,477,26,64,29,Yes,No,No,Yes
+67,179,98,30.585811928466654,Male,A+,Low,Low,peanuts,M0687,Salad,Yes,No,329,15,28,38,No,Yes,No,Yes
+44,156,70,28.763971071663377,Male,A+,Normal,Normal,none,M0688,Dal Bhat,No,Yes,549,5,26,13,Yes,No,Yes,Yes
+19,159,84,33.22653376053162,Female,O-,High,Low,none,M0689,Salad,No,Yes,743,25,35,10,Yes,No,No,Yes
+22,181,81,24.724520008546747,Male,A-,Normal,Normal,none,M0690,Dal Bhat,Yes,No,305,11,38,22,Yes,No,No,Yes
+46,183,79,23.589835468362743,Male,AB-,Low,Normal,dairy,M0691,Chicken Curry,Yes,No,200,24,25,18,Yes,No,Yes,No
+54,177,88,28.088991030674453,Female,AB+,Low,Low,peanuts,M0692,Chicken Curry,No,Yes,783,12,30,23,No,Yes,Yes,Yes
+55,164,98,36.43664485425343,Female,O-,Low,Low,peanuts,M0693,Dal Bhat,Yes,No,631,14,95,18,Yes,Yes,No,No
+36,179,61,19.038107424861895,Female,A-,Normal,High,dairy,M0694,Salad,Yes,No,505,9,80,21,No,No,No,No
+25,186,90,26.014568158168572,Female,A-,Low,Low,none,M0695,Dal Bhat,No,Yes,726,13,61,39,Yes,Yes,Yes,No
+65,178,96,30.299204645878046,Male,O-,Low,High,none,M0696,Vegetable Soup,Yes,No,252,29,32,33,No,No,No,No
+62,171,67,22.91303307000445,Male,B-,Normal,Low,seafood,M0697,Momo,No,Yes,719,29,31,21,No,Yes,No,No
+18,153,70,29.903028749626213,Male,A-,High,Normal,eggs,M0698,Chicken Curry,Yes,No,529,5,93,12,No,Yes,No,No
+39,169,62,21.707923392038097,Male,B-,High,Low,gluten,M0699,Momo,No,Yes,757,6,39,5,No,No,Yes,No
+69,181,70,21.36686914318855,Male,A+,Low,Normal,eggs,M0700,Vegetable Soup,No,Yes,524,23,69,11,No,No,No,No
+34,185,57,16.654492330168004,Female,A+,Normal,Normal,peanuts,M0701,Vegetable Soup,No,Yes,313,18,55,9,Yes,No,Yes,Yes
+24,153,95,40.582681874492714,Male,A-,Low,Normal,peanuts,M0702,Chicken Curry,No,Yes,346,24,88,28,No,No,Yes,No
+42,176,89,28.731921487603305,Male,A+,Normal,High,peanuts,M0703,Chicken Curry,No,Yes,365,14,56,32,Yes,Yes,Yes,No
+62,166,95,34.47525039918711,Male,AB+,Normal,Low,eggs,M0704,Vegetable Soup,Yes,No,578,13,31,21,No,No,No,No
+21,161,56,21.60410477990818,Female,B-,High,Normal,gluten,M0705,Pizza,Yes,No,338,14,59,24,Yes,Yes,Yes,Yes
+53,171,72,24.622960911049557,Female,B-,High,Normal,seafood,M0706,Momo,Yes,No,498,10,73,7,Yes,No,No,No
+23,166,93,33.74945565394107,Male,A-,Normal,High,eggs,M0707,Momo,No,Yes,475,21,21,30,Yes,Yes,Yes,Yes
+48,159,81,32.03987184051263,Female,A+,Low,Low,gluten,M0708,Pizza,Yes,No,377,29,69,19,No,No,No,No
+36,150,60,26.666666666666668,Female,B+,High,Low,none,M0709,Salad,No,Yes,553,10,60,12,Yes,Yes,No,No
+61,171,71,24.280975342840534,Female,AB-,Low,High,none,M0710,Momo,No,Yes,353,8,64,17,No,Yes,No,Yes
+56,175,71,23.183673469387756,Female,O-,High,High,peanuts,M0711,Dal Bhat,Yes,No,400,24,28,7,No,Yes,Yes,No
+44,167,92,32.987916382803256,Female,O-,High,Low,dairy,M0712,Vegetable Soup,No,Yes,314,7,81,5,Yes,No,No,Yes
+27,163,74,27.85200797922391,Female,B-,Low,High,peanuts,M0713,Vegetable Soup,Yes,No,753,27,66,13,Yes,No,No,Yes
+43,178,71,22.408786769347305,Female,A-,High,Low,dairy,M0714,Pizza,No,Yes,267,23,24,35,No,No,Yes,No
+36,161,77,29.705644072373747,Male,A-,High,Low,gluten,M0715,Momo,No,Yes,644,22,95,30,No,No,Yes,No
+56,185,78,22.79035792549306,Male,AB+,Low,Normal,none,M0716,Salad,Yes,No,644,28,20,21,No,Yes,No,Yes
+20,184,62,18.312854442344044,Female,O+,High,Normal,eggs,M0717,Momo,No,Yes,525,8,63,38,No,Yes,Yes,Yes
+62,161,67,25.847768218818715,Male,AB-,High,Low,dairy,M0718,Vegetable Soup,Yes,No,558,12,41,13,No,Yes,Yes,No
+30,156,51,20.956607495069033,Male,O+,High,Low,gluten,M0719,Chicken Curry,No,Yes,344,21,57,17,No,No,Yes,No
+67,178,78,24.61810377477591,Female,B-,Low,Low,none,M0720,Dal Bhat,Yes,No,474,9,38,9,Yes,Yes,No,No
+45,160,70,27.343749999999996,Male,O-,Normal,Low,eggs,M0721,Pizza,No,Yes,708,17,99,17,No,Yes,Yes,Yes
+37,182,64,19.32133800265668,Female,AB+,Low,Low,dairy,M0722,Chicken Curry,Yes,No,378,29,50,5,No,No,No,No
+45,155,76,31.63371488033298,Female,AB+,Normal,Low,peanuts,M0723,Salad,Yes,No,676,5,86,29,Yes,No,Yes,Yes
+25,164,99,36.808447352766215,Female,AB+,High,High,peanuts,M0724,Chicken Curry,No,Yes,613,17,61,8,Yes,Yes,Yes,No
+58,181,80,24.41927902078691,Male,B-,Normal,Low,peanuts,M0725,Chicken Curry,Yes,No,352,8,45,14,Yes,No,No,Yes
+56,160,64,24.999999999999996,Male,O+,Low,High,gluten,M0726,Salad,No,Yes,303,26,32,32,No,No,Yes,Yes
+18,172,72,24.337479718766904,Male,O-,Low,High,peanuts,M0727,Chicken Curry,No,Yes,274,28,77,10,Yes,No,Yes,No
+20,175,73,23.836734693877553,Male,AB+,High,Low,seafood,M0728,Pizza,Yes,No,327,18,37,31,Yes,No,Yes,Yes
+30,183,93,27.77031263997133,Female,O-,Normal,Low,none,M0729,Vegetable Soup,Yes,No,767,7,86,16,No,Yes,Yes,Yes
+45,183,62,18.513541759980885,Female,A+,High,High,gluten,M0730,Momo,Yes,No,544,9,22,7,No,Yes,No,Yes
+66,178,71,22.408786769347305,Male,A-,High,High,eggs,M0731,Chicken Curry,Yes,No,730,11,74,37,No,Yes,No,Yes
+42,153,92,39.30112349950873,Female,A-,Low,Low,peanuts,M0732,Pizza,Yes,No,358,5,77,14,No,Yes,No,Yes
+50,166,86,31.20917404557991,Female,O-,Normal,Low,none,M0733,Momo,No,Yes,737,27,82,35,Yes,Yes,No,No
+55,184,82,24.22022684310019,Male,B+,Normal,High,dairy,M0734,Momo,Yes,No,625,16,71,19,No,No,No,No
+23,162,52,19.81405273586343,Female,B+,Normal,High,peanuts,M0735,Chicken Curry,No,Yes,222,15,43,11,Yes,Yes,No,Yes
+61,188,68,19.23947487550928,Male,B-,Normal,High,none,M0736,Pizza,Yes,No,246,28,91,18,No,Yes,No,No
+62,164,72,26.769779892920884,Female,B-,High,Normal,seafood,M0737,Vegetable Soup,Yes,No,724,12,28,18,Yes,No,Yes,Yes
+49,178,78,24.61810377477591,Male,A-,High,High,dairy,M0738,Chicken Curry,Yes,No,343,29,56,7,No,No,No,Yes
+62,178,79,24.933720489837143,Female,A+,Low,Normal,seafood,M0739,Salad,No,Yes,784,10,72,7,No,No,No,No
+64,160,88,34.37499999999999,Female,AB-,High,Low,eggs,M0740,Momo,Yes,No,788,26,99,26,No,Yes,No,Yes
+38,181,93,28.387411861664784,Male,O+,High,Low,none,M0741,Chicken Curry,No,Yes,618,6,43,23,Yes,No,Yes,Yes
+33,151,96,42.103416516819436,Male,O+,Low,High,seafood,M0742,Momo,No,Yes,284,23,40,39,Yes,No,No,Yes
+38,163,74,27.85200797922391,Male,B-,Low,Low,eggs,M0743,Pizza,No,Yes,615,24,59,16,Yes,No,No,No
+28,169,86,30.110990511536716,Male,A+,Low,Low,none,M0744,Dal Bhat,Yes,No,681,24,81,9,No,Yes,No,No
+54,171,96,32.83061454806607,Female,B-,High,Low,none,M0745,Chicken Curry,No,Yes,655,28,89,14,Yes,No,Yes,Yes
+53,160,57,22.265624999999996,Female,AB-,High,Low,seafood,M0746,Vegetable Soup,Yes,No,496,18,88,37,No,No,No,Yes
+52,176,91,29.3775826446281,Male,O+,Low,Normal,none,M0747,Chicken Curry,No,Yes,311,5,33,17,No,Yes,Yes,Yes
+36,152,65,28.133656509695292,Female,O-,Low,Normal,peanuts,M0748,Momo,Yes,No,429,14,61,39,No,No,Yes,Yes
+37,166,57,20.685150239512268,Male,B-,Low,High,none,M0749,Pizza,No,Yes,295,20,69,36,Yes,Yes,Yes,Yes
+35,177,50,15.959653994701394,Male,AB+,High,High,gluten,M0750,Salad,Yes,No,577,8,80,15,No,Yes,Yes,No
+64,178,93,29.352354500694357,Female,O-,High,High,eggs,M0751,Vegetable Soup,Yes,No,355,15,23,28,Yes,No,No,No
+58,170,54,18.68512110726644,Female,AB-,Normal,Low,none,M0752,Pizza,Yes,No,620,20,91,39,No,Yes,Yes,No
+66,165,52,19.100091827364558,Male,AB-,High,Low,gluten,M0753,Chicken Curry,No,Yes,304,24,94,23,No,No,Yes,No
+31,186,50,14.452537865649207,Male,B-,High,Normal,none,M0754,Salad,No,Yes,529,5,36,10,No,No,No,Yes
+32,169,53,18.556773222226116,Male,A-,High,Normal,none,M0755,Pizza,Yes,No,638,20,76,39,Yes,No,Yes,Yes
+48,155,89,37.04474505723204,Female,B-,Low,High,seafood,M0756,Dal Bhat,No,Yes,331,23,67,8,Yes,No,Yes,No
+18,168,84,29.761904761904766,Female,A-,High,Normal,peanuts,M0757,Vegetable Soup,No,Yes,581,25,63,37,No,Yes,Yes,No
+20,154,81,34.15415753078091,Female,AB-,Low,Normal,eggs,M0758,Momo,No,Yes,337,26,64,17,Yes,No,Yes,Yes
+33,152,91,39.387119113573405,Female,A+,Normal,Normal,peanuts,M0759,Pizza,No,Yes,469,13,99,23,Yes,No,Yes,No
+40,150,83,36.888888888888886,Male,AB-,Normal,Normal,dairy,M0760,Pizza,No,Yes,749,13,52,16,No,No,Yes,Yes
+28,187,92,26.309016557522373,Male,O+,Low,Normal,seafood,M0761,Dal Bhat,No,Yes,595,13,50,15,No,Yes,No,Yes
+29,164,74,27.513384889946465,Male,O-,Low,High,seafood,M0762,Chicken Curry,No,Yes,756,21,66,10,Yes,Yes,No,Yes
+27,183,59,17.617725223207618,Male,O-,Low,High,peanuts,M0763,Vegetable Soup,Yes,No,663,16,25,16,No,No,No,No
+49,184,70,20.6758034026465,Male,B+,High,Normal,seafood,M0764,Vegetable Soup,Yes,No,649,29,91,31,No,Yes,No,No
+33,174,95,31.37798916633637,Male,B+,Normal,High,peanuts,M0765,Momo,No,Yes,530,17,90,29,Yes,Yes,Yes,No
+25,173,88,29.402920244578837,Female,AB-,Low,Low,seafood,M0766,Pizza,Yes,No,452,12,53,7,Yes,No,Yes,No
+55,161,76,29.319856487018246,Female,O+,High,Normal,none,M0767,Salad,Yes,No,484,20,72,7,No,No,Yes,No
+29,167,76,27.250887446663558,Male,B+,Normal,Low,peanuts,M0768,Pizza,Yes,No,473,22,33,24,Yes,No,No,Yes
+41,164,51,18.961927424152293,Male,O-,High,High,peanuts,M0769,Momo,No,Yes,219,5,35,32,Yes,No,No,No
+45,165,90,33.057851239669425,Female,B-,Normal,High,gluten,M0770,Pizza,No,Yes,438,5,62,27,No,No,Yes,Yes
+25,176,97,31.31456611570248,Female,A+,High,Low,seafood,M0771,Dal Bhat,No,Yes,469,16,92,7,No,Yes,Yes,Yes
+45,157,62,25.153150229218223,Female,A+,Normal,High,seafood,M0772,Pizza,No,Yes,617,10,93,28,No,No,No,Yes
+53,174,58,19.157088122605362,Female,O+,Normal,Normal,peanuts,M0773,Pizza,No,Yes,509,13,31,10,No,No,No,No
+43,166,85,30.84627667295689,Male,AB-,High,Low,none,M0774,Salad,Yes,No,230,27,89,24,Yes,No,No,No
+25,178,71,22.408786769347305,Male,B+,Low,Normal,none,M0775,Dal Bhat,No,Yes,303,9,38,15,Yes,No,No,No
+67,157,91,36.91833340094933,Male,B-,Normal,Low,eggs,M0776,Dal Bhat,Yes,No,385,20,60,36,No,No,Yes,No
+45,164,75,27.885187388459254,Male,A+,Low,High,none,M0777,Pizza,No,Yes,327,22,72,31,No,Yes,No,No
+45,176,61,19.692665289256198,Male,A+,High,Low,seafood,M0778,Vegetable Soup,Yes,No,409,21,48,25,No,No,No,No
+54,156,66,27.12031558185404,Female,AB+,Low,Low,gluten,M0779,Salad,No,Yes,613,22,89,17,No,Yes,Yes,No
+58,152,63,27.268005540166204,Male,AB-,Low,Normal,peanuts,M0780,Pizza,No,Yes,480,5,78,26,Yes,No,Yes,No
+53,178,63,19.883853048857468,Female,AB+,Low,High,dairy,M0781,Pizza,No,Yes,452,23,83,39,Yes,No,Yes,Yes
+44,173,83,27.732299776136855,Male,O-,Low,Normal,gluten,M0782,Momo,No,Yes,218,26,43,26,No,No,No,No
+34,152,69,29.864958448753463,Male,A+,Low,High,dairy,M0783,Momo,No,Yes,335,12,35,32,No,Yes,No,Yes
+26,169,60,21.007667798746546,Male,O+,Normal,Normal,gluten,M0784,Vegetable Soup,No,Yes,422,7,71,25,Yes,No,No,Yes
+50,164,65,24.167162403331353,Male,A-,Normal,Low,none,M0785,Salad,Yes,No,202,29,99,22,Yes,No,No,Yes
+37,174,80,26.42356982428326,Male,A-,Normal,Normal,seafood,M0786,Chicken Curry,No,Yes,435,9,25,35,Yes,No,Yes,Yes
+30,179,55,17.165506694547613,Female,B-,High,High,dairy,M0787,Momo,Yes,No,664,27,56,25,Yes,No,Yes,No
+45,163,68,25.59373706198954,Female,A+,Low,High,gluten,M0788,Chicken Curry,No,Yes,427,12,23,18,No,No,No,No
+65,156,86,35.33859303090072,Female,A+,Normal,Low,seafood,M0789,Dal Bhat,Yes,No,698,23,57,29,Yes,No,No,Yes
+46,166,53,19.233560749020178,Male,O-,High,High,dairy,M0790,Momo,Yes,No,720,22,60,31,Yes,No,No,Yes
+30,169,96,33.61226847799447,Male,A+,Normal,Normal,peanuts,M0791,Momo,Yes,No,338,22,33,27,Yes,Yes,Yes,Yes
+63,185,53,15.485756026296565,Female,O+,Normal,Low,gluten,M0792,Salad,Yes,No,475,25,90,35,No,No,No,No
+52,158,69,27.639801313892,Male,AB+,Low,High,peanuts,M0793,Vegetable Soup,Yes,No,490,5,70,33,No,No,Yes,Yes
+23,187,59,16.872086705367607,Male,A+,High,High,none,M0794,Chicken Curry,Yes,No,252,19,84,34,Yes,No,No,Yes
+35,171,73,24.96494647925858,Female,A+,Low,Normal,peanuts,M0795,Momo,No,Yes,309,22,71,30,Yes,Yes,Yes,No
+68,151,84,36.84048945221701,Male,O-,Low,Normal,peanuts,M0796,Momo,Yes,No,203,29,49,24,No,Yes,Yes,Yes
+22,173,75,25.05930702662969,Female,AB-,Normal,Low,eggs,M0797,Salad,No,Yes,246,11,76,23,No,No,No,No
+64,157,86,34.889853543754306,Male,B+,Low,High,gluten,M0798,Salad,No,Yes,293,20,98,31,Yes,Yes,Yes,No
+42,160,87,33.98437499999999,Female,AB-,High,Normal,none,M0799,Vegetable Soup,Yes,No,759,20,49,29,No,No,Yes,Yes
+19,162,70,26.672763298277697,Male,O-,Low,Low,peanuts,M0800,Chicken Curry,Yes,No,412,19,61,27,Yes,No,No,Yes
+27,166,89,32.29786616344898,Male,AB-,Low,High,seafood,M0801,Dal Bhat,No,Yes,635,10,30,33,No,Yes,Yes,Yes
+47,157,88,35.70124548663232,Female,O-,Low,High,dairy,M0802,Vegetable Soup,Yes,No,707,13,46,19,Yes,No,No,No
+67,170,70,24.221453287197235,Male,O+,Normal,Low,peanuts,M0803,Dal Bhat,Yes,No,404,11,43,7,Yes,Yes,Yes,No
+62,167,59,21.15529420201513,Male,B-,High,Low,none,M0804,Pizza,Yes,No,580,18,58,14,No,Yes,Yes,No
+22,179,87,27.15271058955713,Female,A+,Normal,Normal,peanuts,M0805,Momo,Yes,No,272,15,91,19,Yes,Yes,Yes,Yes
+50,167,95,34.06360930832945,Male,O-,Normal,High,dairy,M0806,Chicken Curry,Yes,No,715,25,37,20,No,No,Yes,Yes
+18,180,53,16.358024691358022,Female,O-,Normal,High,none,M0807,Vegetable Soup,Yes,No,275,20,96,21,No,No,No,Yes
+35,187,94,26.88095170007721,Male,B+,Normal,High,gluten,M0808,Momo,Yes,No,276,29,64,23,No,No,No,Yes
+49,181,69,21.06162815542871,Male,O-,Normal,Low,none,M0809,Chicken Curry,No,Yes,609,10,31,15,Yes,No,No,Yes
+64,160,66,25.781249999999996,Male,A-,High,Normal,gluten,M0810,Chicken Curry,Yes,No,305,26,68,9,Yes,No,Yes,Yes
+66,174,56,18.49649887699828,Male,B-,Low,High,none,M0811,Chicken Curry,No,Yes,750,20,50,9,Yes,No,Yes,No
+28,182,53,16.000483033450067,Female,A+,Normal,Low,dairy,M0812,Momo,No,Yes,675,24,41,18,No,No,No,No
+38,187,78,22.305470559638533,Male,A+,Normal,High,dairy,M0813,Vegetable Soup,No,Yes,474,20,63,30,Yes,Yes,No,No
+43,157,63,25.558846200657225,Female,B+,High,Normal,none,M0814,Salad,No,Yes,287,16,83,12,Yes,No,No,Yes
+42,160,52,20.312499999999996,Male,O+,High,High,peanuts,M0815,Momo,Yes,No,276,21,96,9,Yes,No,No,No
+39,171,73,24.96494647925858,Male,A+,Low,Normal,dairy,M0816,Chicken Curry,No,Yes,276,9,44,11,Yes,No,Yes,No
+44,173,86,28.734672057202044,Male,A-,High,Normal,gluten,M0817,Vegetable Soup,No,Yes,641,29,70,20,No,Yes,No,No
+66,166,65,23.588329220496444,Male,A+,Low,High,gluten,M0818,Pizza,No,Yes,739,17,26,18,Yes,Yes,Yes,Yes
+30,161,53,20.446742023841672,Female,A-,Normal,High,seafood,M0819,Dal Bhat,No,Yes,444,12,25,8,No,Yes,No,Yes
+50,181,73,22.282592106468055,Female,B-,Normal,Normal,eggs,M0820,Chicken Curry,No,Yes,777,28,43,21,No,No,Yes,No
+51,164,83,30.859607376561577,Female,B-,Low,Low,eggs,M0821,Pizza,Yes,No,581,9,38,10,No,Yes,No,Yes
+58,165,79,29.017447199265384,Female,AB+,High,Normal,eggs,M0822,Salad,Yes,No,769,16,28,20,No,Yes,No,Yes
+52,171,67,22.91303307000445,Male,AB+,Low,High,gluten,M0823,Chicken Curry,No,Yes,341,13,55,33,Yes,No,Yes,Yes
+18,177,68,21.705129432793896,Female,A-,High,High,seafood,M0824,Pizza,Yes,No,567,7,59,14,Yes,No,Yes,Yes
+38,169,80,28.01022373166206,Female,O+,Normal,Low,eggs,M0825,Chicken Curry,Yes,No,283,7,43,33,Yes,No,No,No
+65,182,68,20.528921627822726,Male,A+,High,Normal,eggs,M0826,Momo,No,Yes,342,5,67,18,No,Yes,Yes,Yes
+23,159,98,38.764289387286894,Male,O-,Low,Normal,none,M0827,Vegetable Soup,No,Yes,551,29,82,8,Yes,No,No,No
+45,189,95,26.595000139973685,Male,A+,Low,Normal,none,M0828,Pizza,No,Yes,744,26,88,17,No,No,Yes,No
+34,181,68,20.756387167668876,Male,AB+,Normal,High,none,M0829,Vegetable Soup,Yes,No,351,22,72,22,Yes,No,No,Yes
+22,182,71,21.434609346697258,Female,AB-,High,Normal,peanuts,M0830,Momo,No,Yes,357,28,73,37,Yes,No,No,Yes
+48,151,73,32.01613964299811,Female,O-,High,Low,eggs,M0831,Momo,Yes,No,645,16,61,25,Yes,No,No,Yes
+22,182,94,28.378215191402003,Male,A-,High,High,peanuts,M0832,Vegetable Soup,Yes,No,502,13,64,20,No,No,No,No
+55,182,61,18.41565028378215,Male,O-,Normal,High,seafood,M0833,Pizza,Yes,No,649,13,33,19,Yes,Yes,No,No
+20,162,79,30.102118579484827,Male,AB-,High,Normal,gluten,M0834,Vegetable Soup,No,Yes,423,22,48,9,No,No,No,No
+40,179,87,27.15271058955713,Female,A+,Low,Low,eggs,M0835,Vegetable Soup,Yes,No,242,22,25,10,No,Yes,No,No
+54,182,80,24.151672503320853,Female,A+,High,High,gluten,M0836,Dal Bhat,No,Yes,463,11,26,7,No,Yes,No,No
+54,162,85,32.38835543362292,Male,O+,Normal,High,none,M0837,Pizza,No,Yes,202,8,56,16,Yes,No,Yes,No
+27,175,68,22.20408163265306,Male,B+,High,Normal,eggs,M0838,Dal Bhat,No,Yes,467,17,72,37,Yes,Yes,Yes,No
+27,171,97,33.1726001162751,Female,O-,High,Normal,dairy,M0839,Chicken Curry,No,Yes,795,21,37,37,No,Yes,Yes,Yes
+36,188,94,26.595744680851066,Male,AB+,Low,Low,peanuts,M0840,Vegetable Soup,No,Yes,215,28,57,35,No,Yes,No,No
+34,151,85,37.27906670760054,Male,AB-,High,Normal,peanuts,M0841,Chicken Curry,Yes,No,533,6,78,25,No,No,No,No
+38,187,79,22.59143813091595,Female,AB-,Low,Low,eggs,M0842,Pizza,Yes,No,663,18,20,31,No,Yes,No,No
+31,188,98,27.727478497057493,Male,AB-,Low,High,none,M0843,Vegetable Soup,Yes,No,258,7,87,31,No,Yes,Yes,No
+26,175,82,26.775510204081634,Female,AB+,Normal,Low,peanuts,M0844,Chicken Curry,Yes,No,376,9,63,12,Yes,Yes,Yes,Yes
+63,164,67,24.910767400356935,Male,B+,Low,Low,none,M0845,Salad,Yes,No,262,18,66,36,Yes,Yes,Yes,No
+18,183,98,29.26334020126011,Male,A+,Low,Low,seafood,M0846,Momo,No,Yes,760,7,54,30,Yes,No,Yes,No
+68,189,77,21.55594748187341,Female,O+,Normal,High,gluten,M0847,Vegetable Soup,No,Yes,506,27,79,6,No,No,Yes,Yes
+62,160,96,37.49999999999999,Female,O+,Low,Normal,dairy,M0848,Momo,Yes,No,445,11,71,16,No,Yes,No,Yes
+30,152,60,25.969529085872576,Male,AB+,Normal,High,gluten,M0849,Dal Bhat,Yes,No,488,22,27,26,Yes,No,Yes,No
+21,155,94,39.12591050988553,Female,O+,High,Normal,gluten,M0850,Chicken Curry,Yes,No,531,17,99,21,Yes,No,No,No
+18,158,82,32.847300112161506,Male,AB-,Normal,Low,seafood,M0851,Dal Bhat,No,Yes,726,27,60,11,No,Yes,No,No
+66,155,66,27.47138397502601,Male,B-,Low,Low,peanuts,M0852,Vegetable Soup,No,Yes,454,26,22,8,No,No,No,No
+57,158,55,22.031725684986377,Female,B+,Normal,Low,dairy,M0853,Momo,No,Yes,709,14,88,36,No,No,Yes,No
+49,188,53,14.995473064735176,Male,A+,Low,Low,peanuts,M0854,Momo,Yes,No,662,29,33,15,Yes,Yes,Yes,No
+51,180,69,21.296296296296294,Male,B-,High,Low,eggs,M0855,Chicken Curry,Yes,No,398,17,45,5,No,Yes,No,Yes
+45,181,97,29.60837581270413,Female,B+,Normal,Normal,gluten,M0856,Vegetable Soup,Yes,No,470,20,89,29,No,No,Yes,Yes
+48,161,96,37.03560819412831,Female,A-,High,Normal,eggs,M0857,Salad,Yes,No,757,13,77,28,No,No,Yes,No
+25,157,76,30.832893829364274,Male,O-,Low,Low,none,M0858,Salad,No,Yes,263,6,59,21,Yes,No,No,No
+56,157,64,25.96454217209623,Female,AB+,Low,High,gluten,M0859,Chicken Curry,Yes,No,429,27,70,12,No,No,No,No
+43,177,55,17.555619394171533,Female,AB-,High,High,peanuts,M0860,Vegetable Soup,Yes,No,448,9,24,31,Yes,Yes,No,Yes
+51,169,96,33.61226847799447,Female,O+,Normal,Low,gluten,M0861,Chicken Curry,Yes,No,445,26,96,22,No,Yes,No,No
+20,156,63,25.88757396449704,Female,A-,Normal,Normal,none,M0862,Vegetable Soup,No,Yes,786,21,51,31,No,Yes,No,Yes
+67,160,60,23.437499999999996,Male,O+,Low,High,seafood,M0863,Dal Bhat,No,Yes,356,27,99,26,Yes,Yes,Yes,Yes
+29,169,88,30.811246104828268,Male,B-,High,High,eggs,M0864,Chicken Curry,Yes,No,763,26,20,20,No,Yes,No,No
+18,165,58,21.30394857667585,Male,A+,High,High,eggs,M0865,Vegetable Soup,No,Yes,287,8,96,6,Yes,No,Yes,Yes
+61,153,75,32.038959374599514,Female,A+,Normal,Low,peanuts,M0866,Salad,No,Yes,512,21,73,9,No,No,Yes,No
+22,155,65,27.055150884495315,Female,A+,Normal,High,gluten,M0867,Vegetable Soup,No,Yes,265,13,30,22,Yes,Yes,No,Yes
+47,171,54,18.467220683287167,Female,AB-,Normal,High,peanuts,M0868,Vegetable Soup,No,Yes,219,24,72,7,No,Yes,No,No
+47,175,59,19.26530612244898,Female,O+,High,High,seafood,M0869,Chicken Curry,No,Yes,232,6,27,31,Yes,Yes,Yes,No
+34,152,99,42.84972299168975,Female,A-,Normal,High,gluten,M0870,Dal Bhat,Yes,No,757,28,44,21,Yes,No,No,Yes
+65,163,52,19.57168128269788,Female,A+,Normal,Normal,gluten,M0871,Dal Bhat,Yes,No,272,22,59,20,No,No,Yes,Yes
+64,160,62,24.218749999999996,Female,A-,Low,Low,peanuts,M0872,Dal Bhat,Yes,No,542,25,51,10,Yes,No,No,Yes
+40,167,92,32.987916382803256,Male,O+,Normal,Low,peanuts,M0873,Dal Bhat,No,Yes,332,26,47,11,No,Yes,No,No
+32,161,98,37.80718336483932,Male,AB-,Normal,Normal,none,M0874,Pizza,No,Yes,254,15,97,18,Yes,Yes,Yes,Yes
+54,172,79,26.703623580313685,Female,B-,High,Normal,seafood,M0875,Chicken Curry,No,Yes,260,17,22,19,No,Yes,Yes,Yes
+38,161,94,36.264033023417305,Female,AB-,High,Low,none,M0876,Momo,No,Yes,719,12,98,37,No,Yes,No,No
+31,162,55,20.957171162932475,Female,A-,Low,High,eggs,M0877,Chicken Curry,Yes,No,471,5,81,31,No,Yes,No,No
+19,174,66,21.79944510503369,Male,AB-,Normal,High,gluten,M0878,Pizza,Yes,No,445,21,46,33,No,No,No,Yes
+28,168,94,33.30498866213152,Male,AB-,Low,Low,peanuts,M0879,Dal Bhat,Yes,No,375,16,64,9,Yes,Yes,Yes,Yes
+68,185,68,19.86851716581446,Female,B-,High,High,gluten,M0880,Pizza,Yes,No,516,8,44,33,No,No,No,Yes
+56,157,91,36.91833340094933,Female,O+,Low,Normal,gluten,M0881,Salad,Yes,No,330,25,80,36,No,No,No,No
+55,178,84,26.511804065143288,Male,O+,High,High,dairy,M0882,Salad,Yes,No,301,17,63,10,No,No,No,No
+51,181,95,28.997893837184456,Male,AB+,Low,High,eggs,M0883,Chicken Curry,No,Yes,509,13,65,6,No,No,No,Yes
+55,167,75,26.89232313815483,Male,AB-,Low,High,dairy,M0884,Chicken Curry,No,Yes,491,11,33,10,No,No,Yes,No
+67,155,54,22.476586888657646,Male,O+,Normal,Low,gluten,M0885,Momo,Yes,No,694,27,27,8,Yes,Yes,Yes,Yes
+51,167,78,27.968016063681024,Female,O+,Low,Normal,peanuts,M0886,Momo,No,Yes,560,28,67,33,No,Yes,Yes,Yes
+35,168,86,30.470521541950117,Male,B+,Normal,High,gluten,M0887,Salad,Yes,No,537,9,33,29,Yes,Yes,No,No
+47,171,69,23.59700420642249,Male,A+,Normal,Low,eggs,M0888,Dal Bhat,Yes,No,778,9,84,13,Yes,No,No,Yes
+32,186,98,28.326974216672443,Female,AB+,Normal,High,dairy,M0889,Pizza,No,Yes,209,21,99,7,No,No,No,Yes
+44,181,70,21.36686914318855,Male,O-,Normal,Normal,peanuts,M0890,Momo,Yes,No,248,13,26,30,No,No,Yes,No
+68,152,59,25.536703601108034,Male,AB+,Low,High,gluten,M0891,Vegetable Soup,Yes,No,686,10,98,31,Yes,No,Yes,Yes
+51,177,54,17.236426314277505,Male,AB+,High,Normal,seafood,M0892,Momo,Yes,No,520,29,68,36,Yes,No,Yes,Yes
+69,159,85,33.62208773387128,Female,O-,High,High,eggs,M0893,Dal Bhat,No,Yes,768,23,74,5,Yes,No,Yes,No
+55,184,55,16.245274102079396,Male,B+,High,Normal,eggs,M0894,Dal Bhat,No,Yes,332,20,32,20,No,Yes,No,Yes
+50,178,75,23.671253629592222,Female,AB-,Low,High,seafood,M0895,Chicken Curry,No,Yes,782,25,92,15,Yes,No,Yes,Yes
+41,164,53,19.705532421177875,Female,B-,Normal,Normal,gluten,M0896,Pizza,No,Yes,282,6,75,30,Yes,No,Yes,No
+32,182,88,26.56683975365294,Male,O+,High,High,eggs,M0897,Dal Bhat,Yes,No,256,14,75,5,No,Yes,No,No
+47,156,88,36.160420775805385,Male,A+,Low,High,peanuts,M0898,Momo,No,Yes,575,20,34,30,Yes,No,Yes,No
+59,161,99,38.19297095019482,Male,A-,Normal,Low,gluten,M0899,Momo,No,Yes,548,9,76,32,No,Yes,No,Yes
+68,179,84,26.216410224399986,Male,AB-,High,Low,gluten,M0900,Salad,No,Yes,470,19,77,13,Yes,Yes,No,No
+34,170,50,17.301038062283737,Female,O-,Normal,Normal,dairy,M0901,Dal Bhat,Yes,No,682,17,54,26,No,Yes,No,Yes
+22,180,73,22.530864197530864,Male,B-,High,High,eggs,M0902,Vegetable Soup,No,Yes,310,17,35,12,Yes,No,No,No
+46,173,85,28.40054796351365,Male,AB-,High,Normal,eggs,M0903,Chicken Curry,No,Yes,275,17,27,31,No,Yes,No,Yes
+21,169,55,19.257028815517668,Male,O-,High,Low,seafood,M0904,Pizza,Yes,No,357,19,64,23,No,Yes,Yes,Yes
+27,186,90,26.014568158168572,Female,O+,Normal,Normal,dairy,M0905,Vegetable Soup,Yes,No,731,18,59,29,Yes,No,Yes,No
+34,153,95,40.582681874492714,Male,B+,Low,Normal,dairy,M0906,Chicken Curry,Yes,No,528,12,73,25,No,Yes,No,Yes
+27,177,93,29.68495643014459,Male,AB-,Normal,Low,eggs,M0907,Momo,Yes,No,321,15,33,28,Yes,No,Yes,Yes
+34,169,80,28.01022373166206,Female,O-,High,High,gluten,M0908,Vegetable Soup,No,Yes,240,22,78,28,No,No,No,No
+37,173,69,23.054562464499313,Female,O+,Normal,Normal,dairy,M0909,Chicken Curry,Yes,No,366,28,72,23,No,Yes,Yes,Yes
+41,181,73,22.282592106468055,Male,O+,Low,Low,seafood,M0910,Momo,No,Yes,222,8,46,6,No,No,Yes,Yes
+22,185,74,21.62162162162162,Male,B+,Normal,High,dairy,M0911,Momo,No,Yes,478,14,66,18,No,No,Yes,Yes
+51,183,85,25.381468541909282,Male,AB+,Low,Low,seafood,M0912,Momo,No,Yes,668,5,99,36,No,Yes,Yes,No
+23,185,70,20.45288531775018,Male,AB-,Low,Normal,dairy,M0913,Momo,No,Yes,599,9,25,36,No,Yes,Yes,No
+19,151,79,34.64760317529933,Male,AB-,Normal,High,seafood,M0914,Momo,No,Yes,208,17,74,32,No,Yes,Yes,No
+30,164,73,27.141582391433676,Female,AB+,High,High,dairy,M0915,Salad,Yes,No,212,5,63,17,Yes,Yes,Yes,No
+60,183,93,27.77031263997133,Female,A+,Low,Low,dairy,M0916,Vegetable Soup,No,Yes,251,27,37,16,Yes,No,No,No
+60,185,91,26.588750913075234,Male,A+,Normal,Low,peanuts,M0917,Chicken Curry,No,Yes,408,12,35,12,No,Yes,No,No
+65,155,79,32.882414151925076,Male,AB+,Low,Low,seafood,M0918,Salad,No,Yes,749,7,31,19,No,Yes,No,No
+28,188,71,20.088275237664103,Female,B-,High,High,seafood,M0919,Salad,Yes,No,601,7,39,30,No,Yes,Yes,No
+68,161,77,29.705644072373747,Male,A-,Normal,High,seafood,M0920,Dal Bhat,No,Yes,390,11,64,16,Yes,No,Yes,Yes
+64,152,56,24.238227146814403,Male,O+,Normal,Normal,none,M0921,Dal Bhat,No,Yes,250,8,83,31,No,No,No,Yes
+40,167,84,30.11940191473341,Male,A-,Normal,High,dairy,M0922,Dal Bhat,Yes,No,592,7,78,22,Yes,No,No,Yes
+33,189,77,21.55594748187341,Male,O+,High,Normal,seafood,M0923,Pizza,No,Yes,499,19,41,31,No,No,Yes,Yes
+48,170,63,21.79930795847751,Male,AB+,Low,Low,eggs,M0924,Dal Bhat,No,Yes,395,12,66,13,No,No,No,No
+28,164,59,21.936347412254616,Female,A+,Normal,Low,none,M0925,Chicken Curry,Yes,No,616,7,48,5,No,Yes,No,Yes
+33,182,65,19.623233908948194,Male,B-,Low,High,peanuts,M0926,Salad,No,Yes,619,11,64,11,No,No,No,Yes
+25,184,65,19.198960302457465,Male,A+,Low,Low,seafood,M0927,Chicken Curry,No,Yes,721,22,96,30,No,No,No,Yes
+21,175,80,26.122448979591837,Male,A-,High,Low,seafood,M0928,Vegetable Soup,No,Yes,555,15,28,11,Yes,No,Yes,Yes
+57,157,91,36.91833340094933,Female,A+,Normal,High,none,M0929,Dal Bhat,No,Yes,347,15,43,11,No,Yes,No,Yes
+21,185,74,21.62162162162162,Female,AB+,Low,Normal,dairy,M0930,Pizza,No,Yes,564,21,34,12,Yes,Yes,No,No
+42,179,62,19.350207546580943,Female,B-,Normal,High,eggs,M0931,Vegetable Soup,Yes,No,563,10,55,20,Yes,No,No,No
+20,172,55,18.591130340724717,Female,A-,Normal,Normal,peanuts,M0932,Pizza,Yes,No,601,12,32,7,No,Yes,No,Yes
+49,163,93,35.00319921713275,Male,B-,High,High,seafood,M0933,Vegetable Soup,Yes,No,691,5,63,14,No,No,Yes,Yes
+20,163,58,21.829952199932254,Female,AB-,Normal,High,dairy,M0934,Salad,No,Yes,428,14,90,11,No,Yes,No,Yes
+44,151,94,41.226262006052366,Male,O+,Normal,Low,eggs,M0935,Chicken Curry,No,Yes,774,29,91,25,Yes,Yes,No,Yes
+46,186,85,24.56931437160365,Male,A+,Low,High,eggs,M0936,Momo,No,Yes,736,23,97,35,Yes,No,No,No
+49,154,92,38.792376454714116,Female,B-,High,High,peanuts,M0937,Chicken Curry,Yes,No,467,7,95,27,Yes,Yes,No,Yes
+67,187,69,19.73176241814178,Female,B+,Normal,Normal,gluten,M0938,Dal Bhat,No,Yes,604,8,55,31,No,No,No,No
+68,163,67,25.21735857578381,Female,AB-,Low,Low,eggs,M0939,Momo,No,Yes,210,15,80,26,Yes,No,Yes,Yes
+36,188,92,26.029877772747852,Female,A+,High,Normal,gluten,M0940,Pizza,No,Yes,519,19,59,31,Yes,No,No,No
+38,174,70,23.120623596247853,Female,O+,High,Normal,eggs,M0941,Salad,Yes,No,325,5,46,8,Yes,Yes,No,No
+22,169,53,18.556773222226116,Male,B-,Low,Low,peanuts,M0942,Salad,Yes,No,505,13,20,28,No,Yes,Yes,No
+35,151,99,43.41914828297004,Female,A-,Low,Low,none,M0943,Pizza,No,Yes,710,15,53,27,Yes,No,No,Yes
+45,188,82,23.20054323223178,Female,O+,Low,Low,peanuts,M0944,Dal Bhat,No,Yes,288,23,87,23,Yes,No,Yes,Yes
+59,155,76,31.63371488033298,Female,B+,Low,High,peanuts,M0945,Pizza,No,Yes,554,17,40,7,No,Yes,No,No
+39,166,56,20.322252866889244,Male,B-,Low,Low,none,M0946,Vegetable Soup,Yes,No,551,20,52,31,No,No,Yes,Yes
+38,174,55,18.166204254194742,Female,O-,Normal,Low,none,M0947,Dal Bhat,Yes,No,213,8,26,7,No,Yes,Yes,Yes
+23,177,64,20.428357113217785,Male,O-,Normal,Low,dairy,M0948,Momo,Yes,No,456,5,84,32,Yes,Yes,No,No
+18,151,67,29.384676110696898,Female,AB+,High,Normal,eggs,M0949,Pizza,No,Yes,408,24,22,21,Yes,Yes,Yes,Yes
+22,184,81,23.92485822306238,Female,A+,Normal,Normal,dairy,M0950,Dal Bhat,Yes,No,480,17,70,35,Yes,No,No,No
+58,186,60,17.343045438779047,Male,A-,Normal,High,none,M0951,Momo,No,Yes,642,5,98,14,No,No,Yes,Yes
+29,154,69,29.094282341035587,Female,AB+,Normal,Normal,gluten,M0952,Pizza,No,Yes,588,9,73,26,Yes,Yes,Yes,Yes
+43,150,73,32.44444444444444,Male,B-,Low,High,gluten,M0953,Salad,Yes,No,682,9,99,34,No,No,No,No
+63,189,64,17.91663167324543,Male,O-,High,Normal,peanuts,M0954,Pizza,No,Yes,346,18,93,25,No,No,Yes,No
+51,161,97,37.42139577948381,Male,O-,High,Low,seafood,M0955,Chicken Curry,Yes,No,478,27,78,27,Yes,Yes,No,No
+66,185,56,16.362308254200144,Female,O-,High,Normal,peanuts,M0956,Pizza,No,Yes,720,18,25,16,Yes,Yes,Yes,No
+31,172,70,23.661438615467823,Female,B-,High,High,peanuts,M0957,Chicken Curry,No,Yes,633,12,48,29,Yes,No,Yes,Yes
+43,180,91,28.086419753086417,Female,O-,Normal,Normal,seafood,M0958,Momo,Yes,No,343,8,36,24,No,Yes,No,Yes
+62,160,75,29.296874999999993,Male,O+,Normal,Low,eggs,M0959,Pizza,No,Yes,488,11,79,11,No,No,No,Yes
+44,159,93,36.786519520588584,Female,AB-,Low,High,none,M0960,Momo,No,Yes,585,24,41,33,Yes,Yes,Yes,No
+26,152,63,27.268005540166204,Male,B-,High,Low,gluten,M0961,Momo,No,Yes,213,23,43,33,No,Yes,No,Yes
+43,163,86,32.36854981369265,Female,A-,Normal,Low,peanuts,M0962,Dal Bhat,No,Yes,456,19,70,17,Yes,No,No,Yes
+64,165,70,25.71166207529844,Male,AB-,Normal,High,seafood,M0963,Momo,No,Yes,545,26,69,7,Yes,No,Yes,Yes
+39,159,67,26.502116213757365,Male,AB+,Low,Low,dairy,M0964,Momo,No,Yes,544,8,30,6,Yes,No,Yes,No
+64,178,54,17.043302613306402,Male,A-,Low,Low,peanuts,M0965,Pizza,No,Yes,599,23,75,20,No,No,No,No
+47,159,52,20.56880661366243,Female,AB-,Low,Normal,gluten,M0966,Pizza,No,Yes,406,13,90,34,No,No,Yes,Yes
+60,161,72,27.776706145596233,Male,B+,Normal,Low,none,M0967,Salad,Yes,No,371,25,61,10,Yes,Yes,No,Yes
+65,179,75,23.40750912892856,Male,O-,Normal,Low,peanuts,M0968,Dal Bhat,Yes,No,663,17,58,11,Yes,Yes,No,No
+34,150,86,38.22222222222222,Male,B+,Low,Low,peanuts,M0969,Momo,No,Yes,469,18,88,9,No,No,No,No
+43,154,73,30.78090740428403,Male,A+,High,Low,eggs,M0970,Dal Bhat,No,Yes,420,27,67,11,Yes,Yes,No,No
+53,169,98,34.31252407128602,Male,A+,Low,High,seafood,M0971,Chicken Curry,Yes,No,351,18,76,38,No,No,No,No
+18,157,68,27.587326057852245,Male,AB-,Low,Normal,dairy,M0972,Momo,No,Yes,382,26,40,36,Yes,Yes,No,Yes
+25,161,74,28.54828131630724,Female,B+,Low,Low,dairy,M0973,Dal Bhat,Yes,No,598,14,39,17,No,Yes,Yes,No
+66,150,70,31.11111111111111,Female,B-,Low,Low,none,M0974,Salad,Yes,No,271,20,34,34,Yes,No,No,Yes
+52,169,61,21.35779559539232,Male,A-,Normal,High,gluten,M0975,Salad,Yes,No,617,9,88,29,No,No,Yes,No
+69,177,90,28.72737719046251,Female,B+,High,Low,none,M0976,Momo,No,Yes,482,27,96,25,Yes,No,No,Yes
+32,186,82,23.702162099664697,Female,A+,Low,High,peanuts,M0977,Chicken Curry,No,Yes,273,10,70,25,No,Yes,Yes,Yes
+64,186,99,28.61602497398543,Male,B+,High,Normal,peanuts,M0978,Salad,No,Yes,554,6,95,32,No,No,Yes,No
+39,161,53,20.446742023841672,Male,B-,High,Normal,dairy,M0979,Salad,Yes,No,696,17,81,24,No,No,Yes,Yes
+31,186,91,26.303618915481554,Male,B+,High,Low,gluten,M0980,Chicken Curry,Yes,No,527,17,56,38,No,No,No,Yes
+43,177,56,17.87481247406556,Female,A-,Low,Low,seafood,M0981,Dal Bhat,Yes,No,734,23,25,9,Yes,No,Yes,Yes
+45,164,71,26.397977394408095,Male,AB+,Normal,Low,gluten,M0982,Salad,No,Yes,779,22,90,22,No,No,Yes,No
+40,155,82,34.131113423517164,Female,B-,Low,High,peanuts,M0983,Pizza,Yes,No,646,23,45,15,No,No,No,No
+31,169,66,23.1084345786212,Male,A+,High,Low,seafood,M0984,Vegetable Soup,Yes,No,572,5,27,21,Yes,Yes,Yes,No
+41,163,73,27.475629493018182,Female,A-,High,Low,gluten,M0985,Vegetable Soup,No,Yes,561,12,92,26,No,Yes,Yes,Yes
+19,151,83,36.40191219683347,Male,B+,Normal,Normal,gluten,M0986,Salad,Yes,No,292,26,23,24,Yes,Yes,No,Yes
+62,158,77,30.844415958980928,Male,B+,Low,Low,seafood,M0987,Dal Bhat,Yes,No,520,20,40,10,No,Yes,Yes,Yes
+43,186,92,26.59266967279454,Female,AB+,High,Normal,peanuts,M0988,Dal Bhat,No,Yes,523,6,50,38,No,No,Yes,Yes
+31,169,90,31.51150169811982,Female,A+,Normal,Low,gluten,M0989,Momo,No,Yes,583,12,40,18,No,No,No,No
+68,175,88,28.73469387755102,Female,A+,High,Normal,seafood,M0990,Pizza,Yes,No,774,10,44,27,No,Yes,Yes,Yes
+24,178,71,22.408786769347305,Female,O+,Normal,Low,eggs,M0991,Dal Bhat,No,Yes,545,20,34,24,No,Yes,Yes,Yes
+20,150,98,43.55555555555556,Female,A+,Normal,Normal,eggs,M0992,Chicken Curry,Yes,No,302,27,54,17,No,Yes,Yes,Yes
+64,184,66,19.494328922495274,Female,AB+,Low,High,peanuts,M0993,Pizza,No,Yes,414,15,68,36,Yes,No,Yes,No
+40,155,83,34.54734651404786,Male,O-,High,Normal,seafood,M0994,Vegetable Soup,Yes,No,391,21,62,30,Yes,No,No,Yes
+63,186,55,15.897791652214126,Female,O+,Low,Normal,eggs,M0995,Pizza,No,Yes,393,27,60,18,No,No,No,No
+60,154,95,40.05734525215045,Male,O+,High,Normal,seafood,M0996,Chicken Curry,Yes,No,579,23,56,12,No,Yes,No,No
+64,182,55,16.604274846033086,Male,B+,Low,Low,gluten,M0997,Salad,No,Yes,602,15,76,26,Yes,Yes,No,Yes
+62,163,83,31.239414355075468,Female,B+,High,Low,peanuts,M0998,Chicken Curry,No,Yes,799,12,61,26,Yes,Yes,Yes,Yes
+35,161,50,19.28937926777516,Male,A+,Low,Low,eggs,M0999,Chicken Curry,No,Yes,210,26,66,20,No,Yes,No,Yes
+55,169,59,20.65754000210077,Female,O+,Normal,High,gluten,M1000,Salad,No,Yes,386,8,80,31,No,Yes,No,Yes
